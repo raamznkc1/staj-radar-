@@ -12,7 +12,6 @@ import { ROUTES } from "./lib/routes.ts";
 import { DEFAULT_PROFILE, useData, useHashRoute, useLocal, useMarks } from "./lib/store.ts";
 import type { Row } from "./types.ts";
 
-
 export function App() {
   const load = useData();
   const [route, go] = useHashRoute("pano");
@@ -60,8 +59,8 @@ export function App() {
       <footer className="foot">
         <div className="wrap foot-in">
           <p>
-            <b>Staj Radarı</b> ilanları LinkedIn, Kariyer.net, Youthall, Toptalent, anbean, Coderspace, teknoparklar ve şirket
-            kariyer sayfalarından toplar. Başvurmadan önce son tarihi ilanın kendi sayfasından teyit et.
+            <b>Staj Radarı</b> ilanları LinkedIn, Kariyer.net, Youthall, Toptalent, anbean, Coderspace, Techcareer, Indeed, Kariyer
+            Kapısı, teknoparklar ve şirket kariyer sayfalarından toplar. Başvurmadan önce son tarihi ilanın kendi sayfasından teyit et.
           </p>
           <p>Kaydettiklerin, başvuru durumların ve profilin sadece bu tarayıcıda saklanır.</p>
         </div>
