@@ -35,6 +35,7 @@ export const DEPARTMENTS = [
   "Matematik / İstatistik",
   "İşletme / İktisat",
   "Tasarım",
+  "Sosyoloji",
   "Diğer",
 ] as const;
 export type Department = (typeof DEPARTMENTS)[number];

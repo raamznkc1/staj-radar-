@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { citiesFrom, kindFrom, toListing, RawListing } from "../src/normalize.ts";
+import { citiesFrom, departmentsFrom, kindFrom, toListing, RawListing } from "../src/normalize.ts";
 import { parseListings } from "../src/sources/claude.ts";
 import { fetchLever } from "../src/sources/lever.ts";
 
@@ -8,6 +8,10 @@ describe("normalize", () => {
     expect(citiesFrom("İstanbul · hibrit / remote")).toEqual(["İstanbul", "Uzaktan"]);
     expect(citiesFrom("Urla, İzmir")).toEqual(["İzmir"]);
     expect(citiesFrom("Türkiye geneli")).toEqual(["Türkiye geneli"]);
+  });
+  it("sosyoloji bölümünü tanır", () => {
+    expect(departmentsFrom([], "Sosyoloji ve psikoloji öğrencileri")).toEqual(["Sosyoloji"]);
+    expect(departmentsFrom(["Sosyoloji"], "")).toEqual(["Sosyoloji"]);
   });
   it("staj türünü tahmin eder", () => {
     expect(kindFrom("", "Uzun Dönem Yazılım Stajyeri")).toBe("Uzun dönem");
