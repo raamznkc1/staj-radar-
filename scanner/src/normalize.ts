@@ -102,6 +102,7 @@ export function departmentsFrom(given: string[], text: string): Department[] {
   if (/ybs|yönetim bilişim/i.test(text)) out.add("Yönetim Bilişim Sistemleri");
   if (/matematik|istatistik/i.test(text)) out.add("Matematik / İstatistik");
   if (/işletme|iktisat|iibf/i.test(text)) out.add("İşletme / İktisat");
+  if (/sosyoloji|sociology/i.test(text)) out.add("Sosyoloji");
   return [...out];
 }
 
