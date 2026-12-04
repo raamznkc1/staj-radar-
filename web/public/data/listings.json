@@ -1,0 +1,1007 @@
+{
+  "generatedAt": "2026-12-04T19:50:00.000Z",
+  "listings": [
+    {
+      "id": "aselsan-yaz",
+      "dedupeKey": "aselsan|a-yetenek",
+      "company": "ASELSAN",
+      "title": "a Yetenek Yaz Stajı",
+      "location": "Ankara",
+      "cities": [
+        "Ankara"
+      ],
+      "kind": "Yaz stajı",
+      "status": "yakinda",
+      "sector": "Savunma sanayii",
+      "departments": [
+        "Bilgisayar Müh.",
+        "Yazılım Müh.",
+        "Elektrik-Elektronik Müh."
+      ],
+      "classYears": [
+        3,
+        4
+      ],
+      "deadline": null,
+      "opens": "Şubat sonu",
+      "basedOnLastYear": true,
+      "who": "Bilg./Yazılım Müh. 3–4. sınıf, zorunlu staj",
+      "tags": [
+        "savunma",
+        "yaz 2027"
+      ],
+      "note": "Geçen yıl başvurular 27 Şubat–31 Mart arasındaydı. 20, 25 veya 30 iş günü.",
+      "source": "Youthall",
+      "url": "https://www.youthall.com/tr/talent-programs/aselsan-a-yetenek-yaz-staji-programi",
+      "firstSeenAt": "2026-12-04T19:45:00.000Z",
+      "lastSeenAt": "2026-12-04T19:45:00.000Z"
+    },
+    {
+      "id": "aktiftech-uzun",
+      "dedupeKey": "aktiftech-aktif-bank|bilgi-teknolojileri-uzun-part-time",
+      "company": "Aktiftech (Aktif Bank)",
+      "title": "Bilgi Teknolojileri Uzun Dönem Part-time Stajyeri",
+      "location": "İstanbul",
+      "cities": [
+        "İstanbul"
+      ],
+      "kind": "Uzun dönem",
+      "status": "kontrol",
+      "sector": "Finans teknolojisi",
+      "departments": [
+        "Bilgisayar Müh.",
+        "Yazılım Müh.",
+        "Elektrik-Elektronik Müh.",
+        "Endüstri Müh."
+      ],
+      "classYears": [
+        3,
+        4
+      ],
+      "deadline": null,
+      "opens": null,
+      "basedOnLastYear": false,
+      "who": "Bilg./Yazılım Müh. 3–4. sınıf",
+      "tags": [
+        "fintech",
+        "yazılım"
+      ],
+      "note": "Fintech tarafında yazılım; okul dönemi boyunca part time.",
+      "source": "Toptalent",
+      "url": "https://toptalent.co/aktifbank-bilgi-teknolojileri-uzun-donem-stajyeri-114413",
+      "firstSeenAt": "2026-12-04T19:45:00.000Z",
+      "lastSeenAt": "2026-12-04T19:45:00.000Z"
+    },
+    {
+      "id": "anadolu-sigorta-bt",
+      "dedupeKey": "anadolu-sigorta|bilgi-teknolojileri-yari-zamanli",
+      "company": "Anadolu Sigorta",
+      "title": "Bilgi Teknolojileri Stajyeri (yarı zamanlı)",
+      "location": "İstanbul",
+      "cities": [
+        "İstanbul"
+      ],
+      "kind": "Part-time",
+      "status": "kontrol",
+      "sector": "Finans teknolojisi",
+      "departments": [
+        "Bilgisayar Müh.",
+        "Yazılım Müh.",
+        "Elektrik-Elektronik Müh.",
+        "Matematik / İstatistik"
+      ],
+      "classYears": [
+        3,
+        4
+      ],
+      "deadline": null,
+      "opens": null,
+      "basedOnLastYear": false,
+      "who": "Bilgisayar, EEM, Matematik Müh. 3–4. sınıf",
+      "tags": [
+        "react",
+        "java",
+        "python"
+      ],
+      "note": "Python, React veya Java Spring bilgisi isteniyor. İnovasyon ve uygulama geliştirme.",
+      "source": "Toptalent",
+      "url": "https://toptalent.co/anadolu-sigorta-bilgi-teknolojileri-stajyeri-yari-zamanli",
+      "firstSeenAt": "2026-12-04T19:45:00.000Z",
+      "lastSeenAt": "2026-12-04T19:45:00.000Z"
+    },
+    {
+      "id": "analog-devices-ist",
+      "dedupeKey": "analog-devices|software-development-engineering",
+      "company": "Analog Devices",
+      "title": "Software Development Engineering Intern",
+      "location": "İstanbul",
+      "cities": [
+        "İstanbul"
+      ],
+      "kind": "Yaz stajı",
+      "status": "kontrol",
+      "sector": "Yazılım / teknoloji",
+      "departments": [
+        "Bilgisayar Müh.",
+        "Yazılım Müh.",
+        "Elektrik-Elektronik Müh."
+      ],
+      "classYears": [],
+      "deadline": null,
+      "opens": null,
+      "basedOnLastYear": false,
+      "who": "Lisans öğrencisi",
+      "tags": [
+        "yazılım",
+        "global"
+      ],
+      "note": "Global yarı iletken şirketi, gerçek projeler.",
+      "source": "Indeed",
+      "url": "https://tr.indeed.com/q-internship-is-ilanlari.html",
+      "firstSeenAt": "2026-12-04T19:45:00.000Z",
+      "lastSeenAt": "2026-12-04T19:45:00.000Z"
+    },
+    {
+      "id": "baykar-yaz-2027",
+      "dedupeKey": "baykar|yazilim-birimleri-dahil",
+      "company": "Baykar",
+      "title": "2027 Yaz Dönemi Staj (yazılım birimleri dahil)",
+      "location": "İstanbul (birime göre)",
+      "cities": [
+        "İstanbul"
+      ],
+      "kind": "Yaz stajı",
+      "status": "acik",
+      "sector": "Savunma sanayii",
+      "departments": [
+        "Bilgisayar Müh.",
+        "Yazılım Müh.",
+        "Elektrik-Elektronik Müh.",
+        "Makine Müh."
+      ],
+      "classYears": [
+        3,
+        4
+      ],
+      "deadline": "2027-01-15",
+      "opens": null,
+      "basedOnLastYear": false,
+      "who": "Lisans öğrencileri, zorunlu yaz stajı",
+      "tags": [
+        "savunma",
+        "yazılım",
+        "yaz 2027"
+      ],
+      "note": "Kasım ortasında 41 birimde 136 yaz stajı ilanı vardı. Yalnızca bir birime başvurulabiliyor.",
+      "source": "Baykar Kariyer",
+      "url": "https://kariyer.baykartech.com/tr/staj/",
+      "firstSeenAt": "2026-12-04T19:45:00.000Z",
+      "lastSeenAt": "2026-12-04T19:45:00.000Z"
+    },
+    {
+      "id": "bilisim-vadisi",
+      "dedupeKey": "bilisim-vadisi|istihdami",
+      "company": "Bilişim Vadisi",
+      "title": "Stajyer İstihdamı Programı 2027",
+      "location": "Kocaeli / İstanbul / İzmir",
+      "cities": [
+        "İzmir",
+        "İstanbul"
+      ],
+      "kind": "Program",
+      "status": "yakinda",
+      "sector": "Yazılım / teknoloji",
+      "departments": [
+        "Bilgisayar Müh.",
+        "Yazılım Müh."
+      ],
+      "classYears": [],
+      "deadline": null,
+      "opens": "Şubat",
+      "basedOnLastYear": true,
+      "who": "Yazılım, siber güvenlik, AI",
+      "tags": [
+        "yazılım",
+        "ai"
+      ],
+      "note": "2026 programı Şubat'ta açılmıştı.",
+      "source": "Bilişim Vadisi",
+      "url": "https://kariyer.bilisimvadisi.com.tr/",
+      "firstSeenAt": "2026-12-04T19:45:00.000Z",
+      "lastSeenAt": "2026-12-04T19:45:00.000Z"
+    },
+    {
+      "id": "borgwarner-izmir",
+      "dedupeKey": "borgwarner|site-software-applications-engineer-long-term-quality",
+      "company": "BorgWarner",
+      "title": "Site Software Applications Engineer (Long Term Quality Intern)",
+      "location": "İzmir",
+      "cities": [
+        "İzmir"
+      ],
+      "kind": "Uzun dönem",
+      "status": "kontrol",
+      "sector": "Otomotiv / üretim",
+      "departments": [
+        "Bilgisayar Müh.",
+        "Yazılım Müh.",
+        "Endüstri Müh."
+      ],
+      "classYears": [],
+      "deadline": null,
+      "opens": null,
+      "basedOnLastYear": false,
+      "who": "Uzun dönem stajyer",
+      "tags": [
+        "izmir",
+        "otomotiv",
+        "low-code"
+      ],
+      "note": "Power Platform uygulamaları geliştirme. Yaz aylarında listelenmişti, hâlâ açık mı kontrol et.",
+      "source": "Indeed",
+      "url": "https://tr.indeed.com/STAJYER-jobs-in-%C4%B0zmir",
+      "firstSeenAt": "2026-12-04T19:45:00.000Z",
+      "lastSeenAt": "2026-12-04T19:45:00.000Z"
+    },
+    {
+      "id": "cezeri-yaz-2027",
+      "dedupeKey": "cezeri-robot|",
+      "company": "Cezeri Robot",
+      "title": "2027 Yaz Dönemi Staj",
+      "location": "İstanbul",
+      "cities": [
+        "İstanbul"
+      ],
+      "kind": "Yaz stajı",
+      "status": "acik",
+      "sector": "Veri / yapay zekâ",
+      "departments": [
+        "Bilgisayar Müh.",
+        "Yazılım Müh.",
+        "Elektrik-Elektronik Müh.",
+        "Makine Müh."
+      ],
+      "classYears": [],
+      "deadline": "2027-01-15",
+      "opens": null,
+      "basedOnLastYear": false,
+      "who": "Tek birime başvuru",
+      "tags": [
+        "ai",
+        "robotik"
+      ],
+      "note": "Yapay zeka ve robotik; son tarih teyit edilmeli.",
+      "source": "Cezeri Kariyer",
+      "url": "https://kariyer.cezerirobot.com/tr/open-positions-filter/2027-yaz-donemi-staj",
+      "firstSeenAt": "2026-12-04T19:45:00.000Z",
+      "lastSeenAt": "2026-12-04T19:45:00.000Z"
+    },
+    {
+      "id": "dogus-teknoloji",
+      "dedupeKey": "dogus-teknoloji|gelecege-giris",
+      "company": "Doğuş Teknoloji",
+      "title": "Geleceğe Giriş 2027",
+      "location": "İstanbul / uzaktan",
+      "cities": [
+        "İstanbul",
+        "Uzaktan"
+      ],
+      "kind": "Program",
+      "status": "yakinda",
+      "sector": "Yazılım / teknoloji",
+      "departments": [
+        "Bilgisayar Müh.",
+        "Yazılım Müh."
+      ],
+      "classYears": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "deadline": null,
+      "opens": "Şubat",
+      "basedOnLastYear": true,
+      "who": "2., 3., 4. sınıf",
+      "tags": [
+        "yazılım",
+        "uzaktan"
+      ],
+      "note": "Hibrit/online.",
+      "source": "Youthall",
+      "url": "https://www.youthall.com/tr/talent-programs/dogus-teknoloji-gelecege-giris",
+      "firstSeenAt": "2026-12-04T19:45:00.000Z",
+      "lastSeenAt": "2026-12-04T19:45:00.000Z"
+    },
+    {
+      "id": "dream-games",
+      "dedupeKey": "dream-games|",
+      "company": "Dream Games",
+      "title": "Yaz Stajı 2027",
+      "location": "İstanbul",
+      "cities": [
+        "İstanbul"
+      ],
+      "kind": "Yaz stajı",
+      "status": "yakinda",
+      "sector": "Oyun",
+      "departments": [
+        "Bilgisayar Müh.",
+        "Yazılım Müh."
+      ],
+      "classYears": [
+        2,
+        3
+      ],
+      "deadline": null,
+      "opens": "Ocak",
+      "basedOnLastYear": true,
+      "who": "2. veya 3. sınıf",
+      "tags": [
+        "oyun",
+        "unity"
+      ],
+      "note": "Unity/C#; geçen yıl son başvuru Şubat başı.",
+      "source": "Dream Games",
+      "url": "https://www.dreamgames.com/summer-internship",
+      "firstSeenAt": "2026-12-04T19:45:00.000Z",
+      "lastSeenAt": "2026-12-04T19:45:00.000Z"
+    },
+    {
+      "id": "ekobim-izmir",
+      "dedupeKey": "ekobim-yazilim|basvurulari",
+      "company": "Ekobim Yazılım",
+      "title": "Staj başvuruları",
+      "location": "İzmir",
+      "cities": [
+        "İzmir"
+      ],
+      "kind": "Yaz stajı",
+      "status": "kontrol",
+      "sector": "Yazılım / teknoloji",
+      "departments": [
+        "Bilgisayar Müh.",
+        "Yazılım Müh."
+      ],
+      "classYears": [
+        3,
+        4
+      ],
+      "deadline": null,
+      "opens": null,
+      "basedOnLastYear": false,
+      "who": "Bilgisayar Müh. 3–4. sınıf, staj boyunca İzmir'de ikamet",
+      "tags": [
+        "izmir",
+        "yazılım"
+      ],
+      "note": "İzmir'de, doğrudan Bilgisayar Mühendisliği 3. sınıfları arıyor.",
+      "source": "Indeed",
+      "url": "https://tr.indeed.com/q-stajyer-yaz%C4%B1l%C4%B1m-l-%C4%B0zmir-is-ilanlari.html",
+      "firstSeenAt": "2026-12-04T19:45:00.000Z",
+      "lastSeenAt": "2026-12-04T19:45:00.000Z"
+    },
+    {
+      "id": "fergani-yaz-2027",
+      "dedupeKey": "fergani-uzay|",
+      "company": "Fergani Uzay",
+      "title": "2027 Yaz Dönemi Stajı",
+      "location": "İstanbul",
+      "cities": [
+        "İstanbul"
+      ],
+      "kind": "Yaz stajı",
+      "status": "acik",
+      "sector": "Savunma sanayii",
+      "departments": [
+        "Bilgisayar Müh.",
+        "Yazılım Müh.",
+        "Elektrik-Elektronik Müh."
+      ],
+      "classYears": [],
+      "deadline": null,
+      "opens": null,
+      "basedOnLastYear": false,
+      "who": "Birime göre",
+      "tags": [
+        "uzay"
+      ],
+      "note": "Gömülü yazılım, aviyonik, uydu sistemleri.",
+      "source": "Fergani Kariyer",
+      "url": "https://kariyer.ferganispace.com/tr/staj/",
+      "firstSeenAt": "2026-12-04T19:45:00.000Z",
+      "lastSeenAt": "2026-12-04T19:45:00.000Z"
+    },
+    {
+      "id": "garanti-tech-yaz",
+      "dedupeKey": "garanti-bbva-teknoloji|",
+      "company": "Garanti BBVA Teknoloji",
+      "title": "Yaz Stajı Programı",
+      "location": "İstanbul",
+      "cities": [
+        "İstanbul"
+      ],
+      "kind": "Yaz stajı",
+      "status": "yakinda",
+      "sector": "Finans teknolojisi",
+      "departments": [
+        "Bilgisayar Müh.",
+        "Yazılım Müh.",
+        "Endüstri Müh.",
+        "Matematik / İstatistik",
+        "Elektrik-Elektronik Müh.",
+        "Yönetim Bilişim Sistemleri"
+      ],
+      "classYears": [
+        2,
+        3
+      ],
+      "deadline": null,
+      "opens": "Mart",
+      "basedOnLastYear": true,
+      "who": "2. veya 3. sınıf",
+      "tags": [
+        "fintech",
+        "yazılım",
+        "yaz 2027"
+      ],
+      "note": "1 aylık teknoloji stajı, mentorluk.",
+      "source": "Youthall",
+      "url": "https://www.youthall.com/tr/talent-programs/garanti-bbva-teknoloji-yaz-staji-programi",
+      "firstSeenAt": "2026-12-04T19:45:00.000Z",
+      "lastSeenAt": "2026-12-04T19:45:00.000Z"
+    },
+    {
+      "id": "havelsan-aday",
+      "dedupeKey": "havelsan|gelecegim-havelsan-aday-muhendislik",
+      "company": "HAVELSAN",
+      "title": "Geleceğim HAVELSAN Aday Mühendislik Programı",
+      "location": "Ankara",
+      "cities": [
+        "Ankara"
+      ],
+      "kind": "Program",
+      "status": "kontrol",
+      "sector": "Savunma sanayii",
+      "departments": [
+        "Bilgisayar Müh.",
+        "Yazılım Müh.",
+        "Elektrik-Elektronik Müh."
+      ],
+      "classYears": [
+        3,
+        4
+      ],
+      "deadline": null,
+      "opens": null,
+      "basedOnLastYear": false,
+      "who": "Bilg./Yazılım/EEM 3–4. sınıf",
+      "tags": [
+        "savunma",
+        "yazılım"
+      ],
+      "note": "Stajdan bağımsız aday mühendislik programı; önceden staj şartı yok.",
+      "source": "Sakarya Üni. SSS",
+      "url": "https://cs.sakarya.edu.tr/sites/cs.sakarya.edu.tr/file/Sikca_Sorulan_Sorular.pdf",
+      "firstSeenAt": "2026-12-04T19:45:00.000Z",
+      "lastSeenAt": "2026-12-04T19:45:00.000Z"
+    },
+    {
+      "id": "logo-login-tech",
+      "dedupeKey": "logo-yazilim|log-in-tech",
+      "company": "Logo Yazılım",
+      "title": "LOG-in Tech Staj Programı",
+      "location": "İstanbul / İzmir",
+      "cities": [
+        "İstanbul",
+        "İzmir"
+      ],
+      "kind": "Program",
+      "status": "yakinda",
+      "sector": "Yazılım / teknoloji",
+      "departments": [
+        "Bilgisayar Müh.",
+        "Yazılım Müh."
+      ],
+      "classYears": [],
+      "deadline": null,
+      "opens": "Yaz dönemi",
+      "basedOnLastYear": false,
+      "who": "Lisans öğrencisi",
+      "tags": [
+        "izmir",
+        "yazılım"
+      ],
+      "note": "Kış dönemi 22 Kasım'da kapandı.",
+      "source": "Youthall",
+      "url": "https://www.youthall.com/tr/yetenek-programlari/logo-yazilim-log-in-tech-staj-programi",
+      "firstSeenAt": "2026-12-04T19:45:00.000Z",
+      "lastSeenAt": "2026-12-04T19:45:00.000Z"
+    },
+    {
+      "id": "norm-holding",
+      "dedupeKey": "norm|universite",
+      "company": "Norm Holding",
+      "title": "Üniversite Yaz Dönemi Staj Programı",
+      "location": "İzmir / Manisa",
+      "cities": [
+        "İzmir"
+      ],
+      "kind": "Yaz stajı",
+      "status": "kontrol",
+      "sector": "Otomotiv / üretim",
+      "departments": [],
+      "classYears": [
+        3,
+        4
+      ],
+      "deadline": null,
+      "opens": null,
+      "basedOnLastYear": false,
+      "who": "3–4. sınıf, iyi İngilizce",
+      "tags": [
+        "izmir"
+      ],
+      "note": "Tarih bilgisi yok.",
+      "source": "Peoplise",
+      "url": "https://live.peoplise.com/normholding/application/landing/f304cd13-e794-44a1-ac1a-0723d1b11d01",
+      "firstSeenAt": "2026-12-04T19:45:00.000Z",
+      "lastSeenAt": "2026-12-04T19:45:00.000Z"
+    },
+    {
+      "id": "pg-it-2027",
+      "dedupeKey": "p-and-g|summer-information-technology",
+      "company": "P&G",
+      "title": "Summer Internship 2027: Information Technology",
+      "location": "İstanbul",
+      "cities": [
+        "İstanbul"
+      ],
+      "kind": "Yaz stajı",
+      "status": "acik",
+      "sector": "FMCG / perakende",
+      "departments": [],
+      "classYears": [
+        3
+      ],
+      "deadline": "2026-12-16",
+      "opens": null,
+      "basedOnLastYear": false,
+      "who": "2028 mezunu lisans/yüksek lisans, akıcı İngilizce",
+      "tags": [
+        "it",
+        "yaz 2027"
+      ],
+      "note": "Temmuz–Eylül, 10 hafta, ofiste.",
+      "source": "Youthall",
+      "url": "https://www.youthall.com/en/pgcareersturkey/summer-internship-2027-information-technology_115/",
+      "firstSeenAt": "2026-12-04T19:45:00.000Z",
+      "lastSeenAt": "2026-12-04T19:45:00.000Z"
+    },
+    {
+      "id": "peak-yaz",
+      "dedupeKey": "peak|software-data-devops",
+      "company": "Peak",
+      "title": "Yaz Stajı 2027 (Software / Data / DevOps)",
+      "location": "İstanbul",
+      "cities": [
+        "İstanbul"
+      ],
+      "kind": "Yaz stajı",
+      "status": "yakinda",
+      "sector": "Oyun",
+      "departments": [
+        "Bilgisayar Müh.",
+        "Yazılım Müh."
+      ],
+      "classYears": [
+        3,
+        4
+      ],
+      "deadline": null,
+      "opens": "Ocak",
+      "basedOnLastYear": true,
+      "who": "3–4. sınıf, haftada 5 gün ofis",
+      "tags": [
+        "oyun",
+        "yazılım"
+      ],
+      "note": "Eski yıllarda Ocak–Şubat arası açıldı.",
+      "source": "Peak",
+      "url": "https://peak.com/internships",
+      "firstSeenAt": "2026-12-04T19:45:00.000Z",
+      "lastSeenAt": "2026-12-04T19:45:00.000Z"
+    },
+    {
+      "id": "shell-it-infra",
+      "dedupeKey": "shell|it-infrastructure",
+      "company": "Shell",
+      "title": "IT Infrastructure Internship",
+      "location": "İstanbul",
+      "cities": [
+        "İstanbul"
+      ],
+      "kind": "Uzun dönem",
+      "status": "acik",
+      "sector": "Enerji",
+      "departments": [
+        "Bilgisayar Müh.",
+        "Yazılım Müh."
+      ],
+      "classYears": [],
+      "deadline": "2026-12-16",
+      "opens": null,
+      "basedOnLastYear": false,
+      "who": "SGK girişi okuldan, iyi İngilizce",
+      "tags": [
+        "it",
+        "altyapı"
+      ],
+      "note": "En az 3 ay, ücretli; altyapı ve donanım destek işi.",
+      "source": "Youthall",
+      "url": "https://www.youthall.com/tr/Shell/it-infrastructure-internship_1330/",
+      "firstSeenAt": "2026-12-04T19:45:00.000Z",
+      "lastSeenAt": "2026-12-04T19:45:00.000Z"
+    },
+    {
+      "id": "siemens-working-student",
+      "dedupeKey": "siemens|part-time-working-student-software-development-engineer",
+      "company": "Siemens",
+      "title": "Part Time Working Student (Software Development Engineer)",
+      "location": "İstanbul",
+      "cities": [
+        "İstanbul"
+      ],
+      "kind": "Part-time",
+      "status": "kontrol",
+      "sector": "Otomotiv / üretim",
+      "departments": [
+        "Bilgisayar Müh.",
+        "Yazılım Müh."
+      ],
+      "classYears": [
+        4
+      ],
+      "deadline": null,
+      "opens": null,
+      "basedOnLastYear": false,
+      "who": "Yaz 2027'de mezun olacaklar",
+      "tags": [
+        "yazılım",
+        "endüstri"
+      ],
+      "note": "Endüstriyel yazılım. İlan 2027 mezunlarını istiyor; bir sonraki dönem için takip et.",
+      "source": "Indeed",
+      "url": "https://tr.indeed.com/q-software-engineer,-internship-l-istanbul-is-ilanlari.html",
+      "firstSeenAt": "2026-12-04T19:45:00.000Z",
+      "lastSeenAt": "2026-12-04T19:45:00.000Z"
+    },
+    {
+      "id": "softtech-rtt",
+      "dedupeKey": "softtech|road-to-tech",
+      "company": "Softtech",
+      "title": "Road to Tech Staj Programı",
+      "location": "İstanbul",
+      "cities": [
+        "İstanbul"
+      ],
+      "kind": "Yaz stajı",
+      "status": "yakinda",
+      "sector": "Yazılım / teknoloji",
+      "departments": [
+        "Bilgisayar Müh.",
+        "Yazılım Müh."
+      ],
+      "classYears": [
+        3,
+        4
+      ],
+      "deadline": null,
+      "opens": "Mart",
+      "basedOnLastYear": true,
+      "who": "Bilg./Yazılım Müh. 3–4. sınıf",
+      "tags": [
+        "yazılım",
+        "hackerrank"
+      ],
+      "note": "Geçen yıl son başvuru 5 Nisan'dı; Haziran–Eylül haftada en az 3 gün. HackerRank sınavı var.",
+      "source": "Coderspace",
+      "url": "https://coderspace.io/en/events/softtech-road-to-tech-staj-programi/",
+      "firstSeenAt": "2026-12-04T19:45:00.000Z",
+      "lastSeenAt": "2026-12-04T19:45:00.000Z"
+    },
+    {
+      "id": "tusas-sky",
+      "dedupeKey": "tusas|sky-discover",
+      "company": "TUSAŞ",
+      "title": "SKY Discover Yaz Stajı",
+      "location": "Ankara",
+      "cities": [
+        "Ankara"
+      ],
+      "kind": "Yaz stajı",
+      "status": "yakinda",
+      "sector": "Savunma sanayii",
+      "departments": [
+        "Bilgisayar Müh.",
+        "Yazılım Müh.",
+        "Elektrik-Elektronik Müh.",
+        "Makine Müh.",
+        "Endüstri Müh."
+      ],
+      "classYears": [
+        3,
+        4
+      ],
+      "deadline": null,
+      "opens": "Mart",
+      "basedOnLastYear": true,
+      "who": "3–4. sınıf, GNO ≥ 3,00, zorunlu staj",
+      "tags": [
+        "havacılık",
+        "savunma"
+      ],
+      "note": "Not ortalaması şartı var; geçmiş yıllarda son başvuru 31 Mart civarı.",
+      "source": "Youthall",
+      "url": "https://www.youthall.com/tr/talent-programs/tusas-turk-havacilik-ve-uzay-sanayii-sky-discover-yaz-staji-programi",
+      "firstSeenAt": "2026-12-04T19:45:00.000Z",
+      "lastSeenAt": "2026-12-04T19:45:00.000Z"
+    },
+    {
+      "id": "teknopark-izmir",
+      "dedupeKey": "teknopark-izmir|genel-basvuru-surekli-acik",
+      "company": "Teknopark İzmir",
+      "title": "Staj / genel başvuru (sürekli açık)",
+      "location": "İzmir (Urla)",
+      "cities": [
+        "İzmir"
+      ],
+      "kind": "Yaz stajı",
+      "status": "acik",
+      "sector": "Yazılım / teknoloji",
+      "departments": [],
+      "classYears": [
+        2,
+        3,
+        4
+      ],
+      "deadline": null,
+      "opens": null,
+      "basedOnLastYear": false,
+      "who": "Üniversite öğrencisi",
+      "tags": [
+        "izmir",
+        "teknopark"
+      ],
+      "note": "CV park içindeki firmalara iletiliyor.",
+      "source": "Teknopark İzmir",
+      "url": "https://www.teknoparkizmir.com.tr/tr/kariyer/genel-basvuru/",
+      "firstSeenAt": "2026-12-04T19:45:00.000Z",
+      "lastSeenAt": "2026-12-04T19:45:00.000Z"
+    },
+    {
+      "id": "trendyol-talent",
+      "dedupeKey": "trendyol|trendyol-talent-technology",
+      "company": "Trendyol",
+      "title": "Trendyol Talent Program 2027 – Technology",
+      "location": "İstanbul · hibrit",
+      "cities": [
+        "İstanbul",
+        "Uzaktan"
+      ],
+      "kind": "Uzun dönem",
+      "status": "yakinda",
+      "sector": "E-ticaret",
+      "departments": [],
+      "classYears": [
+        3,
+        4,
+        5
+      ],
+      "deadline": null,
+      "opens": "Ocak",
+      "basedOnLastYear": true,
+      "who": "3–4. sınıf, haftada en az 3 gün, İngilizce",
+      "tags": [
+        "e-ticaret",
+        "yazılım",
+        "uzun dönem"
+      ],
+      "note": "Geçen yıl başvurular Ocak'ta açılıp 23 Mart'ta kapandı; staj Temmuz–Ocak. 2027 takvimi varsayım. Trendyol Lever kullanıyor: api.lever.co/v0/postings/trendyol",
+      "source": "Coderspace / Trendyol",
+      "url": "https://coderspace.io/en/events/trendyol-talent-program-2026/",
+      "firstSeenAt": "2026-12-04T19:45:00.000Z",
+      "lastSeenAt": "2026-12-04T19:45:00.000Z"
+    },
+    {
+      "id": "tunca-dikkat",
+      "dedupeKey": "tunca-group-tnc-group-software-persona|kariyer-net-te-yazilim-ilani",
+      "company": "Tunca Group / TNC Group (Software Persona)",
+      "title": "Kariyer.net'te “Yazılım Stajyeri” ilanı",
+      "location": "Uzaktan",
+      "cities": [
+        "Uzaktan"
+      ],
+      "kind": "Program",
+      "status": "dikkat",
+      "sector": "Diğer",
+      "departments": [],
+      "classYears": [],
+      "deadline": null,
+      "opens": null,
+      "basedOnLastYear": false,
+      "who": "",
+      "tags": [],
+      "note": "Stajyerden 3500 TL 'staj dosya masrafı' istemişti; program uygulamalı staj sayılmıyor. Kara listeye ekle.",
+      "source": "Kariyer.net",
+      "url": "https://www.kariyer.net/is-ilanlari/yazilim+stajyeri",
+      "firstSeenAt": "2026-12-04T19:45:00.000Z",
+      "lastSeenAt": "2026-12-04T19:45:00.000Z"
+    },
+    {
+      "id": "turkcell-gncytnk",
+      "dedupeKey": "turkcell|gncytnk-ve-part-time",
+      "company": "Turkcell",
+      "title": "GNÇYTNK: Staj ve Part Time",
+      "location": "Türkiye (lokasyon ilanda)",
+      "cities": [
+        "İstanbul"
+      ],
+      "kind": "Program",
+      "status": "kontrol",
+      "sector": "Telekom",
+      "departments": [],
+      "classYears": [
+        3
+      ],
+      "deadline": null,
+      "opens": null,
+      "basedOnLastYear": false,
+      "who": "Staj: zorunlu stajı olan lisans öğrencisi · Part time: 3. sınıf, 2028 baharında mezun",
+      "tags": [
+        "telekom",
+        "part time",
+        "yazılım"
+      ],
+      "note": "Part time kolu 3. sınıflar için, sonunda tam zamanlı iş imkânı var. Sayfada tarih yok.",
+      "source": "Turkcell Kariyer",
+      "url": "https://www.turkcell.com.tr/hakkimizda/insankaynaklari/turkcell-gncytnk-programi/detay",
+      "firstSeenAt": "2026-12-04T19:45:00.000Z",
+      "lastSeenAt": "2026-12-04T19:45:00.000Z"
+    },
+    {
+      "id": "tubitak-bilgem",
+      "dedupeKey": "tubitak-bilgem|basvuru-formu-surekli-acik",
+      "company": "TÜBİTAK BİLGEM",
+      "title": "Staj başvuru formu (sürekli açık)",
+      "location": "Ankara / İstanbul / Kocaeli",
+      "cities": [
+        "Ankara",
+        "İstanbul"
+      ],
+      "kind": "Yaz stajı",
+      "status": "kontrol",
+      "sector": "Araştırma / kamu",
+      "departments": [
+        "Bilgisayar Müh.",
+        "Yazılım Müh.",
+        "Elektrik-Elektronik Müh."
+      ],
+      "classYears": [],
+      "deadline": null,
+      "opens": null,
+      "basedOnLastYear": false,
+      "who": "Bilgisayar mühendisliği öğrencileri",
+      "tags": [
+        "araştırma",
+        "kamu"
+      ],
+      "note": "Formda sınıf, GNO ve enstitü tercihi isteniyor.",
+      "source": "BİLGEM",
+      "url": "https://staj.bilgem.gov.tr/staj-basvuru",
+      "firstSeenAt": "2026-12-04T19:45:00.000Z",
+      "lastSeenAt": "2026-12-04T19:45:00.000Z"
+    },
+    {
+      "id": "isbank-masterclass",
+      "dedupeKey": "turkiye-is-bankasi|masterclass",
+      "company": "Türkiye İş Bankası",
+      "title": "MasterClass Staj Programı",
+      "location": "İstanbul",
+      "cities": [
+        "İstanbul"
+      ],
+      "kind": "Yaz stajı",
+      "status": "yakinda",
+      "sector": "Finans teknolojisi",
+      "departments": [],
+      "classYears": [
+        3,
+        4
+      ],
+      "deadline": null,
+      "opens": "Mart",
+      "basedOnLastYear": true,
+      "who": "Lisans öğrencileri",
+      "tags": [
+        "banka",
+        "teknoloji"
+      ],
+      "note": "Geçen yıl son başvuru 23 Mart; staj 20 veya 30 iş günü.",
+      "source": "Coderspace",
+      "url": "https://coderspace.io/etkinlikler/is-bankasi-masterclass-staj-programi/",
+      "firstSeenAt": "2026-12-04T19:45:00.000Z",
+      "lastSeenAt": "2026-12-04T19:45:00.000Z"
+    },
+    {
+      "id": "ulusal-staj-2027",
+      "dedupeKey": "ulusal-staj-programi-iskur|basvurulari",
+      "company": "Ulusal Staj Programı (İŞKUR)",
+      "title": "2027 dönemi staj başvuruları",
+      "location": "Türkiye geneli",
+      "cities": [
+        "Türkiye geneli",
+        "İzmir",
+        "İstanbul",
+        "Ankara"
+      ],
+      "kind": "Program",
+      "status": "acik",
+      "sector": "Araştırma / kamu",
+      "departments": [],
+      "classYears": [
+        2,
+        3,
+        4
+      ],
+      "deadline": "2026-12-14",
+      "opens": null,
+      "basedOnLastYear": false,
+      "who": "1 Ocak 1992 ve sonrası doğan lisans öğrencileri",
+      "tags": [
+        "kamu",
+        "özel sektör",
+        "zorunlu staj"
+      ],
+      "note": "Kamu kurumları, üniversiteler ve özel şirketlerin stajlarına tek başvuru. Zorunlu staj için güvenli bir yedek.",
+      "source": "İŞKUR",
+      "url": "https://ulusalstajprogrami.iskur.gov.tr/",
+      "firstSeenAt": "2026-12-04T19:45:00.000Z",
+      "lastSeenAt": "2026-12-04T19:45:00.000Z"
+    },
+    {
+      "id": "ykt-future-squad",
+      "dedupeKey": "yapi-kredi-teknoloji|future-squad",
+      "company": "Yapı Kredi Teknoloji",
+      "title": "Future Squad Yaz Stajı 2027",
+      "location": "İstanbul / uzaktan",
+      "cities": [
+        "İstanbul",
+        "Uzaktan"
+      ],
+      "kind": "Yaz stajı",
+      "status": "yakinda",
+      "sector": "Finans teknolojisi",
+      "departments": [
+        "Bilgisayar Müh.",
+        "Yazılım Müh."
+      ],
+      "classYears": [
+        3
+      ],
+      "deadline": null,
+      "opens": "Mart",
+      "basedOnLastYear": true,
+      "who": "3. sınıf",
+      "tags": [
+        "fintech"
+      ],
+      "note": "Geçen yıl son başvuru 10 Mart.",
+      "source": "ODTÜ KPM",
+      "url": "https://kpm.metu.edu.tr/stajyer-yapi-kredi-teknoloji/",
+      "firstSeenAt": "2026-12-04T19:45:00.000Z",
+      "lastSeenAt": "2026-12-04T19:45:00.000Z"
+    }
+  ],
+  "lastRun": null
+}
