@@ -12,7 +12,8 @@ LinkedIn, Kariyer.net, Youthall, Toptalent, anbean, Coderspace, Techcareer, Secr
 
 ## Özellikler
 
-- **Pano:** Kalan gün sayısı büyük rakamla; 14 günden az kalanlar kırmızı. Şehir, sektör, tür ve durum filtreleri; arama; son tarihe, uyum puanına ya da yeniliğe göre sıralama.
+- **Radar:** Her ilan dönen bir radar ekranında nokta; merkeze yakınlık kalan günü, renk sektörü gösterir. Noktaya tıklayınca ilan açılır.
+- **Pano:** Sektör renginde ilan kartları; kalan gün sayısı büyük rakamla, 14 günden az kalanlar kırmızı. Şehir, sektör, tür ve durum filtreleri; arama; son tarihe, uyum puanına ya da yeniliğe göre sıralama.
 - **Önümüzdeki 60 gün çizelgesi:** Bütün son tarihler tek bir zaman çizgisinde.
 - **Uyum puanı:** Bölüm, sınıf, şehir ve bildiğin teknolojilere göre 0–100 puan; neden uyduğu ya da uymadığı ilanın detayında yazar.
 - **Takvim:** Son başvuru tarihleri ve geçmiş yıllara göre açılması beklenen programlar, aylara göre.

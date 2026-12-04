@@ -1,6 +1,7 @@
 import { useMemo, useState } from "react";
 import type { Status } from "@staj/shared";
 import { STATUS_LABEL, sortKey } from "../lib/format.ts";
+import { sectorStyle } from "../lib/sector.ts";
 import { useLocal, type Mark, type Marks } from "../lib/store.ts";
 import { DEFAULT_FILTERS, type Filters, type Row } from "../types.ts";
 import { ListingRow } from "./ListingRow.tsx";
@@ -73,7 +74,7 @@ export function Board({ rows, marks, update, onOpen }: Props) {
           <span>Sadece bana uygun olanlar</span>
         </label>
         <Group title="Şehir" items={cities} selected={f.cities} onToggle={(v) => toggle("cities", v)} />
-        <Group title="Sektör" items={sectors} selected={f.sectors} onToggle={(v) => toggle("sectors", v)} />
+        <Group title="Sektör" items={sectors} selected={f.sectors} onToggle={(v) => toggle("sectors", v)} colored />
         <Group title="Tür" items={kinds} selected={f.kinds} onToggle={(v) => toggle("kinds", v)} />
         <label className="switch">
           <input type="checkbox" checked={f.showHidden} onChange={(e) => set({ showHidden: e.target.checked })} />
@@ -131,8 +132,8 @@ export function Board({ rows, marks, update, onOpen }: Props) {
           <p className="empty">Bu filtrelerle ilan yok. Filtreleri gevşetmeyi ya da aramayı değiştirmeyi dene.</p>
         ) : (
           <ol className="rows">
-            {list.map((r) => (
-              <ListingRow key={r.id} row={r} mark={marks[r.id]} update={update} onOpen={onOpen} />
+            {list.map((r, i) => (
+              <ListingRow key={r.id} index={i} row={r} mark={marks[r.id]} update={update} onOpen={onOpen} />
             ))}
           </ol>
         )}
@@ -146,8 +147,10 @@ function Group({
   items,
   selected,
   onToggle,
+  colored,
 }: {
   title: string;
+  colored?: boolean;
   items: [string, number][];
   selected: string[];
   onToggle: (v: string) => void;
@@ -160,7 +163,10 @@ function Group({
       {shown.map(([v, n]) => (
         <label key={v} className="check">
           <input type="checkbox" checked={selected.includes(v)} onChange={() => onToggle(v)} />
-          <span>{v}</span>
+          <span>
+            {colored && <i className="dot" style={sectorStyle(v)} aria-hidden="true" />}
+            {v}
+          </span>
           <span className="mute n">{n}</span>
         </label>
       ))}
