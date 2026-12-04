@@ -29,6 +29,7 @@ jobs:
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           MAX_SEARCHES_PER_RUN: ${{ vars.MAX_SEARCHES_PER_RUN || '40' }}
+          TOPICS_PER_RUN: ${{ vars.TOPICS_PER_RUN || '10' }}
           MONTHLY_BUDGET_USD: ${{ vars.MONTHLY_BUDGET_USD || '8' }}
       - name: Haftalık özeti yenile
         run: npm run digest > /dev/null

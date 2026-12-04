@@ -20,6 +20,10 @@ export const SECTORS = [
   "Enerji",
   "Danışmanlık",
   "FMCG / perakende",
+  "Havacılık / lojistik",
+  "Sağlık / ilaç",
+  "Medya / iletişim",
+  "STK / sosyal",
   "Araştırma / kamu",
   "Diğer",
 ] as const;

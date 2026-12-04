@@ -1,11 +1,21 @@
 import Anthropic from "@anthropic-ai/sdk";
 import type { Listing, ScanRun } from "@staj/shared";
-import { GREENHOUSE_BOARDS, LEVER_COMPANIES, SEARCH_TOPICS } from "./config.ts";
+import {
+  ASHBY_BOARDS,
+  GREENHOUSE_BOARDS,
+  LEVER_COMPANIES,
+  RECRUITEE_COMPANIES,
+  SEARCH_TOPICS,
+  TOPICS_PER_RUN,
+} from "./config.ts";
 import { mergeAll } from "./merge.ts";
 import { toListing, type RawListing } from "./normalize.ts";
 import { searchWithClaude } from "./sources/claude.ts";
+import { fetchAshby } from "./sources/ashby.ts";
 import { fetchGreenhouse } from "./sources/greenhouse.ts";
 import { fetchLever } from "./sources/lever.ts";
+import { fetchRecruitee } from "./sources/recruitee.ts";
+import { pickTopics } from "./topics.ts";
 import { appendRun, loadData, loadRuns, saveData, spentThisMonth } from "./store.ts";
 
 const env = (k: string, d: number) => (process.env[k] ? Number(process.env[k]) : d);
@@ -24,23 +34,23 @@ async function main() {
   };
   const raws: RawListing[] = [];
 
-  // 1) Ücretsiz kaynaklar: Lever ve Greenhouse
-  for (const c of LEVER_COMPANIES) {
-    try {
-      const r = await fetchLever(c);
-      raws.push(...r);
-      run.sources[`lever:${c}`] = { found: r.length };
-    } catch (e) {
-      run.sources[`lever:${c}`] = { found: 0, error: String(e) };
-    }
-  }
-  for (const b of GREENHOUSE_BOARDS) {
-    try {
-      const r = await fetchGreenhouse(b);
-      raws.push(...r);
-      run.sources[`greenhouse:${b}`] = { found: r.length };
-    } catch (e) {
-      run.sources[`greenhouse:${b}`] = { found: 0, error: String(e) };
+  // 1) Ücretsiz kaynaklar: şirketlerin herkese açık iş ilanı API'leri
+  const free: [string, Record<string, string>, (slug: string, name: string) => Promise<RawListing[]>][] = [
+    ["lever", LEVER_COMPANIES, fetchLever],
+    ["greenhouse", GREENHOUSE_BOARDS, fetchGreenhouse],
+    ["ashby", ASHBY_BOARDS, fetchAshby],
+    ["recruitee", RECRUITEE_COMPANIES, fetchRecruitee],
+  ];
+  for (const [kind, companies, fetchFn] of free) {
+    for (const [slug, name] of Object.entries(companies)) {
+      const key = `${kind}:${slug}`;
+      try {
+        const r = await fetchFn(slug, name);
+        raws.push(...r);
+        run.sources[key] = { found: r.length };
+      } catch (e) {
+        run.sources[key] = { found: 0, error: String(e) };
+      }
     }
   }
 
@@ -54,8 +64,10 @@ async function main() {
     console.log(`Aylık bütçe doldu (${spent.toFixed(2)} / ${budget} $): Claude araması atlandı.`);
   } else {
     const client = new Anthropic({ apiKey: key });
-    const perTopic = Math.max(2, Math.floor(env("MAX_SEARCHES_PER_RUN", 40) / SEARCH_TOPICS.length));
-    for (const t of SEARCH_TOPICS) {
+    const topics = pickTopics(SEARCH_TOPICS, env("TOPICS_PER_RUN", TOPICS_PER_RUN), now);
+    console.log(`Bu taramadaki konular: ${topics.map((t) => t.name).join(", ")}`);
+    const perTopic = Math.max(2, Math.floor(env("MAX_SEARCHES_PER_RUN", 40) / topics.length));
+    for (const t of topics) {
       if (spent + run.costUsd >= budget) break;
       try {
         const r = await searchWithClaude(client, t.prompt, perTopic, now);

@@ -34,6 +34,15 @@ export const RawListing = z.object({
 });
 export type RawListing = z.infer<typeof RawListing>;
 
+/**
+ * Metni aramaya hazırlar: hem Türkçe hem İngilizce kurala göre küçük harfe çevirip yan yana koyar.
+ * Böylece "Istanbul" (→ ıstanbul / istanbul), "UNICEF" ve "HAVACILIK" aynı kalıplarla bulunur.
+ */
+export function fold(s: string): string {
+  return `${s.toLocaleLowerCase("tr")}
+${s.toLowerCase()}`;
+}
+
 const CITY_RULES: [RegExp, string][] = [
   [/istanbul/, "İstanbul"],
   [/ankara/i, "Ankara"],
@@ -50,7 +59,7 @@ const CITY_RULES: [RegExp, string][] = [
 ];
 
 export function citiesFrom(location: string): string[] {
-  const loc = location.toLocaleLowerCase("tr");
+  const loc = fold(location);
   const out = CITY_RULES.filter(([r]) => r.test(loc)).map(([, c]) => c);
   if (!out.length && /türkiye|turkey/.test(loc)) return ["Türkiye geneli"];
   return [...new Set(out)];
@@ -60,7 +69,7 @@ const KINDS: Kind[] = ["Yaz stajı", "Uzun dönem", "Part-time", "Program", "Gö
 export function kindFrom(kind: string, title: string): Kind {
   const exact = KINDS.find((k) => k.toLocaleLowerCase("tr") === kind.toLocaleLowerCase("tr"));
   if (exact) return exact;
-  const t = `${kind} ${title}`.toLocaleLowerCase("tr");
+  const t = fold(`${kind} ${title}`);
   if (/uzun dönem|long.?term|wintern/i.test(t)) return "Uzun dönem";
   if (/part.?time|yarı zamanlı|working student/i.test(t)) return "Part-time";
   if (/gönüllü/i.test(t)) return "Gönüllü";
@@ -77,6 +86,10 @@ const SECTOR_RULES: [RegExp, Sector][] = [
   [/trendyol|hepsiburada|getir|e-ticaret|amazon/i, "E-ticaret"],
   [/otomotiv|ford|tofaş|toyota|borgwarner|üretim|fabrika|arçelik|bosch|siemens/i, "Otomotiv / üretim"],
   [/enerji|shell|tüpraş|elektrik dağıtım/i, "Enerji"],
+  [/havacılık|havayolu|airline|\bthy\b|pegasus|\btav\b|lojistik|kargo|\bekol\b|arkas/i, "Havacılık / lojistik"],
+  [/ilaç|pharma|sağlık|hastane|biyotek|abdi ibrahim|pfizer|roche|novartis|acıbadem|memorial/i, "Sağlık / ilaç"],
+  [/medya|reklam|ajans|iletişim|pazarlama|marketing|marcom|sosyal medya|içerik/i, "Medya / iletişim"],
+  [/\bstk\b|dernek|vakıf|undp|unicef|unhcr|\biom\b|sosyal hizmet|ipsos|konda/i, "STK / sosyal"],
   [/tübitak|ulusal staj|tcmb|belediye|kamu|bilgem/i, "Araştırma / kamu"],
   [/danışman|consult|deloitte|pwc|kpmg|\bey\b/i, "Danışmanlık"],
   [/p&g|unilever|perakende|fmcg/i, "FMCG / perakende"],
@@ -86,14 +99,14 @@ const SECTOR_RULES: [RegExp, Sector][] = [
 export function sectorFrom(given: string, text: string): Sector {
   const exact = SECTORS.find((s) => s === given);
   if (exact) return exact;
-  const t = text.toLocaleLowerCase("tr");
+  const t = fold(text);
   return SECTOR_RULES.find(([r]) => r.test(t))?.[1] ?? "Diğer";
 }
 
 export function departmentsFrom(given: string[], text: string): Department[] {
   const exact = given.filter((g): g is Department => (DEPARTMENTS as readonly string[]).includes(g));
   if (exact.length) return exact;
-  text = text.toLocaleLowerCase("tr");
+  text = fold(text);
   const out = new Set<Department>();
   if (/bilgisayar|computer|yazılım|software|bilişim/i.test(text)) out.add("Bilgisayar Müh.").add("Yazılım Müh.");
   if (/elektrik|elektronik|eem/i.test(text)) out.add("Elektrik-Elektronik Müh.");
@@ -102,7 +115,8 @@ export function departmentsFrom(given: string[], text: string): Department[] {
   if (/ybs|yönetim bilişim/i.test(text)) out.add("Yönetim Bilişim Sistemleri");
   if (/matematik|istatistik/i.test(text)) out.add("Matematik / İstatistik");
   if (/işletme|iktisat|iibf/i.test(text)) out.add("İşletme / İktisat");
-  if (/sosyoloji|sociology/i.test(text)) out.add("Sosyoloji");
+  if (/sosyoloji|sociology|sosyal bilim|psikoloji/i.test(text)) out.add("Sosyoloji");
+  if (/tasarım|design|ui\/ux|grafik/i.test(text)) out.add("Tasarım");
   return [...out];
 }
 
