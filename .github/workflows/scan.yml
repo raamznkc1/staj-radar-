@@ -1,0 +1,45 @@
+name: İlan taraması
+
+on:
+  schedule:
+    # Her gün İstanbul saatiyle 09:17 ve 18:17 (UTC 06:17 ve 15:17)
+    - cron: "17 6,15 * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: scan
+  cancel-in-progress: false
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Tara
+        run: npm run scan
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          MAX_SEARCHES_PER_RUN: ${{ vars.MAX_SEARCHES_PER_RUN || '40' }}
+          MONTHLY_BUDGET_USD: ${{ vars.MONTHLY_BUDGET_USD || '8' }}
+      - name: Haftalık özeti yenile
+        run: npm run digest > /dev/null
+      - name: Değişiklik varsa kaydet
+        run: |
+          git config user.name "staj-radari-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add web/public/data
+          if git diff --cached --quiet; then
+            echo "Yeni bir şey yok."
+          else
+            git commit -m "Veri: otomatik tarama $(date -u +'%Y-%m-%d %H:%M') UTC"
+            git push
+          fi
