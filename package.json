@@ -1,0 +1,16 @@
+{
+  "name": "staj-radari",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Türkiye'deki staj ilanlarını tek yerde toplayan, filtreleyen ve başvuru takibi yapan uygulama",
+  "workspaces": ["shared", "scanner", "web"],
+  "scripts": {
+    "dev": "npm run dev -w web",
+    "build": "npm run build -w web",
+    "scan": "npm run scan -w scanner",
+    "digest": "npm run digest -w scanner",
+    "test": "npm run test -w scanner && npm run test -w web",
+    "typecheck": "npm run typecheck -w shared && npm run typecheck -w scanner && npm run typecheck -w web"
+  },
+  "engines": { "node": ">=20" }
+}
