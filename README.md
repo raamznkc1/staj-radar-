@@ -2,7 +2,7 @@
 
 Türkiye'deki staj ilanlarını tek yerde toplayan, profiline göre puanlayan ve başvurularını takip etmeni sağlayan web uygulaması.
 
-LinkedIn, Kariyer.net, Youthall, Toptalent, anbean, Coderspace, teknoparklar ve şirket kariyer sayfalarındaki ilanları günde iki kez tarar. Son tarihi yaklaşanları öne çıkarır, stajyerden para isteyen şüpheli ilanları ayrı bir "dikkat" listesine alır.
+LinkedIn, Kariyer.net, Youthall, Toptalent, anbean, Coderspace, Techcareer, Secretcv, Yenibiris, Eleman.net, Indeed, Kariyer Kapısı, teknoparklar ve şirket kariyer sayfalarındaki ilanları günde iki kez tarar; yazılımdan sağlığa, medyadan STK'lara kadar bütün sektörleri ve büyük şehirleri kapsar. Son tarihi yaklaşanları öne çıkarır, stajyerden para isteyen şüpheli ilanları ayrı bir "dikkat" listesine alır.
 
 ![Pano](docs/ekran-pano.png)
 
@@ -28,7 +28,7 @@ flowchart LR
   subgraph Kaynaklar
     A[Claude API<br/>web araması]
     B[Lever API]
-    C[Greenhouse API]
+    C[Greenhouse · Ashby<br/>Recruitee API]
   end
   A & B & C --> S[scanner<br/>normalize + birleştir]
   S --> D[(web/public/data<br/>listings.json)]
@@ -38,8 +38,8 @@ flowchart LR
 ```
 
 - **Veritabanı yok.** İlanlar depodaki `web/public/data/listings.json` dosyasında durur. Tarayıcı her çalıştığında bu dosyayı günceller ve commit eder; site bu dosyayı okur. Böylece sunucu, veritabanı ya da ücretli barındırma gerekmez ve her değişikliğin geçmişi git'te görünür.
-- **Neden doğrudan kazıma (scraping) değil?** LinkedIn ve Kariyer.net kullanım şartlarında otomatik kazımayı yasaklıyor; ayrıca bot korumaları yüzünden bu tür kod sürekli bozulur. Bunun yerine Claude API'nin web arama aracını ve şirketlerin herkese açık iş ilanı API'lerini (Lever, Greenhouse) kullanıyorum.
-- **Maliyet kontrolü:** Web araması 1.000 aramada 10 $ (artı token). Tarama başına arama sayısı ve aylık harcama tavanı ayarlanabilir; tavan dolunca sadece ücretsiz kaynaklar taranır. Her taramanın maliyeti `runs.json`'a yazılır.
+- **Neden doğrudan kazıma (scraping) değil?** LinkedIn ve Kariyer.net kullanım şartlarında otomatik kazımayı yasaklıyor; ayrıca bot korumaları yüzünden bu tür kod sürekli bozulur. Bunun yerine Claude API'nin web arama aracını ve şirketlerin herkese açık iş ilanı API'lerini (Lever, Greenhouse, Ashby, Recruitee) kullanıyorum.
+- **Maliyet kontrolü:** Web araması 1.000 aramada 10 $ (artı token). 25 arama konusu (site, sektör, şehir) var; her taramada bunların 10'u sırayla taranır (`TOPICS_PER_RUN`), böylece tarama maliyeti sabit kalırken bütün konular birkaç günde bir dolaşılır. Tarama başına arama sayısı ve aylık harcama tavanı ayarlanabilir; tavan dolunca sadece ücretsiz kaynaklar taranır. Her taramanın maliyeti `runs.json`'a yazılır.
 - **Kişisel veriler sunucuya gitmez:** Profil, kaydedilenler ve notlar sadece tarayıcıda (localStorage) tutulur.
 
 ## Proje yapısı
@@ -47,7 +47,7 @@ flowchart LR
 ```
 shared/    Ortak tipler ve saf fonksiyonlar: tarih, uyum puanı, tekrar önleme, haftalık özet
 scanner/   İlan tarayıcı (Node + TypeScript) ve birim testleri
-  src/sources/   claude.ts · lever.ts · greenhouse.ts
+  src/sources/   claude.ts · lever.ts · greenhouse.ts · ashby.ts · recruitee.ts
   src/config.ts  arama konuları, şirket listeleri, kara liste
 web/       React + Vite arayüz
   public/data/   listings.json · runs.json · digest.md
@@ -77,7 +77,7 @@ export $(cat .env | xargs) && npm run scan
 1. Bu depoyu GitHub'a gönder.
 2. **Settings → Pages → Build and deployment → Source:** "GitHub Actions" seç.
 3. **Settings → Secrets and variables → Actions → New repository secret:** `ANTHROPIC_API_KEY` ekle (https://console.anthropic.com).
-   İstersen **Variables** sekmesinde `MAX_SEARCHES_PER_RUN` ve `MONTHLY_BUDGET_USD` değerlerini değiştir.
+   İstersen **Variables** sekmesinde `MAX_SEARCHES_PER_RUN`, `TOPICS_PER_RUN` ve `MONTHLY_BUDGET_USD` değerlerini değiştir.
 4. **Settings → Actions → General → Workflow permissions:** "Read and write permissions" seç (tarayıcı veriyi commit edebilsin).
 5. **Actions → İlan taraması → Run workflow** ile ilk taramayı başlat. Site `https://<kullanıcı-adın>.github.io/staj-radari/` adresinde yayına girer.
 
@@ -85,8 +85,11 @@ Kendi alan adını kullanmak istersen: alan adını al, **Settings → Pages →
 
 ## Yeni kaynak ekleme
 
-- Lever kullanan bir şirket: `scanner/src/config.ts` içindeki `LEVER_COMPANIES` listesine `jobs.lever.co/<ad>` adresindeki adı ekle.
-- Greenhouse kullanan bir şirket: `GREENHOUSE_BOARDS` listesine ekle.
+- İş ilanı sistemi kullanan bir şirket: `scanner/src/config.ts` içinde ilgili listeye `kısa-ad: "Görünen Ad"` olarak ekle.
+  - Lever (`jobs.lever.co/<ad>`) → `LEVER_COMPANIES`
+  - Greenhouse (`boards.greenhouse.io/<ad>`) → `GREENHOUSE_BOARDS`
+  - Ashby (`jobs.ashbyhq.com/<ad>`) → `ASHBY_BOARDS`
+  - Recruitee (`<ad>.recruitee.com`) → `RECRUITEE_COMPANIES`
 - Yeni bir arama konusu (ör. bir şehir ya da sektör): `SEARCH_TOPICS` listesine ekle.
 - Şüpheli bir şirket: `BLOCKLIST` listesine ekle.
 
