@@ -1,41 +1,6 @@
 {
-  "generatedAt": "2026-12-04T19:50:00.000Z",
+  "generatedAt": "2026-12-05T15:33:30.944Z",
   "listings": [
-    {
-      "id": "aselsan-yaz",
-      "dedupeKey": "aselsan|a-yetenek",
-      "company": "ASELSAN",
-      "title": "a Yetenek Yaz Stajı",
-      "location": "Ankara",
-      "cities": [
-        "Ankara"
-      ],
-      "kind": "Yaz stajı",
-      "status": "yakinda",
-      "sector": "Savunma sanayii",
-      "departments": [
-        "Bilgisayar Müh.",
-        "Yazılım Müh.",
-        "Elektrik-Elektronik Müh."
-      ],
-      "classYears": [
-        3,
-        4
-      ],
-      "deadline": null,
-      "opens": "Şubat sonu",
-      "basedOnLastYear": true,
-      "who": "Bilg./Yazılım Müh. 3–4. sınıf, zorunlu staj",
-      "tags": [
-        "savunma",
-        "yaz 2027"
-      ],
-      "note": "Geçen yıl başvurular 27 Şubat–31 Mart arasındaydı. 20, 25 veya 30 iş günü.",
-      "source": "Youthall",
-      "url": "https://www.youthall.com/tr/talent-programs/aselsan-a-yetenek-yaz-staji-programi",
-      "firstSeenAt": "2026-12-04T19:45:00.000Z",
-      "lastSeenAt": "2026-12-04T19:45:00.000Z"
-    },
     {
       "id": "aktiftech-uzun",
       "dedupeKey": "aktiftech-aktif-bank|bilgi-teknolojileri-uzun-part-time",
@@ -138,6 +103,41 @@
       "note": "Global yarı iletken şirketi, gerçek projeler.",
       "source": "Indeed",
       "url": "https://tr.indeed.com/q-internship-is-ilanlari.html",
+      "firstSeenAt": "2026-12-04T19:45:00.000Z",
+      "lastSeenAt": "2026-12-04T19:45:00.000Z"
+    },
+    {
+      "id": "aselsan-yaz",
+      "dedupeKey": "aselsan|a-yetenek",
+      "company": "ASELSAN",
+      "title": "a Yetenek Yaz Stajı",
+      "location": "Ankara",
+      "cities": [
+        "Ankara"
+      ],
+      "kind": "Yaz stajı",
+      "status": "yakinda",
+      "sector": "Savunma sanayii",
+      "departments": [
+        "Bilgisayar Müh.",
+        "Yazılım Müh.",
+        "Elektrik-Elektronik Müh."
+      ],
+      "classYears": [
+        3,
+        4
+      ],
+      "deadline": null,
+      "opens": "Şubat sonu",
+      "basedOnLastYear": true,
+      "who": "Bilg./Yazılım Müh. 3–4. sınıf, zorunlu staj",
+      "tags": [
+        "savunma",
+        "yaz 2027"
+      ],
+      "note": "Geçen yıl başvurular 27 Şubat–31 Mart arasındaydı. 20, 25 veya 30 iş günü.",
+      "source": "Youthall",
+      "url": "https://www.youthall.com/tr/talent-programs/aselsan-a-yetenek-yaz-staji-programi",
       "firstSeenAt": "2026-12-04T19:45:00.000Z",
       "lastSeenAt": "2026-12-04T19:45:00.000Z"
     },
@@ -549,6 +549,33 @@
       "lastSeenAt": "2026-12-04T19:45:00.000Z"
     },
     {
+      "id": "obilet-marcom-intern",
+      "dedupeKey": "obilet|marcom",
+      "company": "obilet",
+      "title": "Marcom Intern",
+      "location": "Istanbul, İstanbul, Türkiye",
+      "cities": [
+        "İstanbul"
+      ],
+      "kind": "Program",
+      "status": "acik",
+      "sector": "Medya / iletişim",
+      "departments": [],
+      "classYears": [],
+      "deadline": null,
+      "opens": null,
+      "basedOnLastYear": false,
+      "who": "",
+      "tags": [
+        "growth"
+      ],
+      "note": "Growth ekibi.",
+      "source": "Recruitee",
+      "url": "https://careers.obilet.com/o/marcom-intern-2",
+      "firstSeenAt": "2026-12-05T15:33:29.446Z",
+      "lastSeenAt": "2026-12-05T15:33:29.446Z"
+    },
+    {
       "id": "pg-it-2027",
       "dedupeKey": "p-and-g|summer-information-technology",
       "company": "P&G",
@@ -711,43 +738,6 @@
       "lastSeenAt": "2026-12-04T19:45:00.000Z"
     },
     {
-      "id": "tusas-sky",
-      "dedupeKey": "tusas|sky-discover",
-      "company": "TUSAŞ",
-      "title": "SKY Discover Yaz Stajı",
-      "location": "Ankara",
-      "cities": [
-        "Ankara"
-      ],
-      "kind": "Yaz stajı",
-      "status": "yakinda",
-      "sector": "Savunma sanayii",
-      "departments": [
-        "Bilgisayar Müh.",
-        "Yazılım Müh.",
-        "Elektrik-Elektronik Müh.",
-        "Makine Müh.",
-        "Endüstri Müh."
-      ],
-      "classYears": [
-        3,
-        4
-      ],
-      "deadline": null,
-      "opens": "Mart",
-      "basedOnLastYear": true,
-      "who": "3–4. sınıf, GNO ≥ 3,00, zorunlu staj",
-      "tags": [
-        "havacılık",
-        "savunma"
-      ],
-      "note": "Not ortalaması şartı var; geçmiş yıllarda son başvuru 31 Mart civarı.",
-      "source": "Youthall",
-      "url": "https://www.youthall.com/tr/talent-programs/tusas-turk-havacilik-ve-uzay-sanayii-sky-discover-yaz-staji-programi",
-      "firstSeenAt": "2026-12-04T19:45:00.000Z",
-      "lastSeenAt": "2026-12-04T19:45:00.000Z"
-    },
-    {
       "id": "teknopark-izmir",
       "dedupeKey": "teknopark-izmir|genel-basvuru-surekli-acik",
       "company": "Teknopark İzmir",
@@ -866,6 +856,43 @@
       "note": "Part time kolu 3. sınıflar için, sonunda tam zamanlı iş imkânı var. Sayfada tarih yok.",
       "source": "Turkcell Kariyer",
       "url": "https://www.turkcell.com.tr/hakkimizda/insankaynaklari/turkcell-gncytnk-programi/detay",
+      "firstSeenAt": "2026-12-04T19:45:00.000Z",
+      "lastSeenAt": "2026-12-04T19:45:00.000Z"
+    },
+    {
+      "id": "tusas-sky",
+      "dedupeKey": "tusas|sky-discover",
+      "company": "TUSAŞ",
+      "title": "SKY Discover Yaz Stajı",
+      "location": "Ankara",
+      "cities": [
+        "Ankara"
+      ],
+      "kind": "Yaz stajı",
+      "status": "yakinda",
+      "sector": "Savunma sanayii",
+      "departments": [
+        "Bilgisayar Müh.",
+        "Yazılım Müh.",
+        "Elektrik-Elektronik Müh.",
+        "Makine Müh.",
+        "Endüstri Müh."
+      ],
+      "classYears": [
+        3,
+        4
+      ],
+      "deadline": null,
+      "opens": "Mart",
+      "basedOnLastYear": true,
+      "who": "3–4. sınıf, GNO ≥ 3,00, zorunlu staj",
+      "tags": [
+        "havacılık",
+        "savunma"
+      ],
+      "note": "Not ortalaması şartı var; geçmiş yıllarda son başvuru 31 Mart civarı.",
+      "source": "Youthall",
+      "url": "https://www.youthall.com/tr/talent-programs/tusas-turk-havacilik-ve-uzay-sanayii-sky-discover-yaz-staji-programi",
       "firstSeenAt": "2026-12-04T19:45:00.000Z",
       "lastSeenAt": "2026-12-04T19:45:00.000Z"
     },
@@ -1003,5 +1030,36 @@
       "lastSeenAt": "2026-12-04T19:45:00.000Z"
     }
   ],
-  "lastRun": null
+  "lastRun": {
+    "startedAt": "2026-12-05T15:33:29.446Z",
+    "finishedAt": "2026-12-05T15:33:30.944Z",
+    "sources": {
+      "lever:trendyol": {
+        "found": 0
+      },
+      "lever:dreamgames": {
+        "found": 0
+      },
+      "lever:iyzico": {
+        "found": 0
+      },
+      "lever:picus": {
+        "found": 0
+      },
+      "greenhouse:dreamgames": {
+        "found": 0
+      },
+      "ashby:codeway": {
+        "found": 0
+      },
+      "recruitee:obilet": {
+        "found": 1
+      }
+    },
+    "added": 1,
+    "updated": 0,
+    "closed": 0,
+    "searches": 0,
+    "costUsd": 0
+  }
 }
