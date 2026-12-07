@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T15:36:46.959Z",
+  "generatedAt": "2026-12-07T19:10:37.558Z",
   "listings": [
     {
       "id": "aktiftech-uzun",
@@ -573,7 +573,7 @@
       "source": "Recruitee",
       "url": "https://careers.obilet.com/o/marcom-intern-2",
       "firstSeenAt": "2026-12-05T15:33:29.446Z",
-      "lastSeenAt": "2026-12-06T15:36:44.756Z"
+      "lastSeenAt": "2026-12-07T19:10:26.309Z"
     },
     {
       "id": "pg-it-2027",
@@ -1031,8 +1031,8 @@
     }
   ],
   "lastRun": {
-    "startedAt": "2026-12-06T15:36:44.756Z",
-    "finishedAt": "2026-12-06T15:36:46.959Z",
+    "startedAt": "2026-12-07T19:10:26.309Z",
+    "finishedAt": "2026-12-07T19:10:37.558Z",
     "sources": {
       "lever:trendyol": {
         "found": 0
