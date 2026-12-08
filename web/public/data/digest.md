@@ -1,4 +1,4 @@
-# Staj Radarı haftalık özet · 07.12.2026
+# Staj Radarı haftalık özet · 08.12.2026
 
 30 açık/yakında ilan, 30 tanesi yeni, 3 tanesinin son başvurusu 14 gün içinde, 0 tanesi kapandı.
 Şehre göre: İstanbul 23 · İzmir 7 · Ankara 5 · uzaktan 3 · Türkiye geneli 1
@@ -6,25 +6,25 @@
 ## 1. Son başvurusu 14 gün içinde
 FMCG / perakende (1)
 
-* YENİ P&G – Summer Internship 2027: Information Technology – `İstanbul` – son: 16.12.2026 (9 gün kaldı) (bu hafta taramada çıkmadı, önceki haftadan) – 2028 mezunu lisans/yüksek lisans, akıcı İngilizce – [başvuru linki](https://www.youthall.com/en/pgcareersturkey/summer-internship-2027-information-technology_115/)
+* YENİ P&G – Summer Internship 2027: Information Technology – `İstanbul` – son: 16.12.2026 (8 gün kaldı) (bu hafta taramada çıkmadı, önceki haftadan) – 2028 mezunu lisans/yüksek lisans, akıcı İngilizce – [başvuru linki](https://www.youthall.com/en/pgcareersturkey/summer-internship-2027-information-technology_115/)
 
 Enerji (1)
 
-* YENİ Shell – IT Infrastructure Internship – `İstanbul` – son: 16.12.2026 (9 gün kaldı) (bu hafta taramada çıkmadı, önceki haftadan) – SGK girişi okuldan, iyi İngilizce – [başvuru linki](https://www.youthall.com/tr/Shell/it-infrastructure-internship_1330/)
+* YENİ Shell – IT Infrastructure Internship – `İstanbul` – son: 16.12.2026 (8 gün kaldı) (bu hafta taramada çıkmadı, önceki haftadan) – SGK girişi okuldan, iyi İngilizce – [başvuru linki](https://www.youthall.com/tr/Shell/it-infrastructure-internship_1330/)
 
 Araştırma / kamu (1)
 
-* YENİ Ulusal Staj Programı (İŞKUR) – 2027 dönemi staj başvuruları – `Türkiye geneli` – son: 14.12.2026 (7 gün kaldı) (bu hafta taramada çıkmadı, önceki haftadan) – 1 Ocak 1992 ve sonrası doğan lisans öğrencileri – [başvuru linki](https://ulusalstajprogrami.iskur.gov.tr/)
+* YENİ Ulusal Staj Programı (İŞKUR) – 2027 dönemi staj başvuruları – `Türkiye geneli` – son: 14.12.2026 (6 gün kaldı) (bu hafta taramada çıkmadı, önceki haftadan) – 1 Ocak 1992 ve sonrası doğan lisans öğrencileri – [başvuru linki](https://ulusalstajprogrami.iskur.gov.tr/)
 
 ## 2. Yeni görülen açık ilanlar
 Savunma sanayii (2)
 
-* YENİ Baykar – 2027 Yaz Dönemi Staj (yazılım birimleri dahil) – `İstanbul (birime göre)` – son: 15.01.2027 (39 gün kaldı) (bu hafta taramada çıkmadı, önceki haftadan) – Lisans öğrencileri, zorunlu yaz stajı – [başvuru linki](https://kariyer.baykartech.com/tr/staj/)
+* YENİ Baykar – 2027 Yaz Dönemi Staj (yazılım birimleri dahil) – `İstanbul (birime göre)` – son: 15.01.2027 (38 gün kaldı) (bu hafta taramada çıkmadı, önceki haftadan) – Lisans öğrencileri, zorunlu yaz stajı – [başvuru linki](https://kariyer.baykartech.com/tr/staj/)
 * YENİ Fergani Uzay – 2027 Yaz Dönemi Stajı – `İstanbul` – son tarih belirtilmemiş (bu hafta taramada çıkmadı, önceki haftadan) – Birime göre – [başvuru linki](https://kariyer.ferganispace.com/tr/staj/)
 
 Veri / yapay zekâ (1)
 
-* YENİ Cezeri Robot – 2027 Yaz Dönemi Staj – `İstanbul` – son: 15.01.2027 (39 gün kaldı) (bu hafta taramada çıkmadı, önceki haftadan) – Tek birime başvuru – [başvuru linki](https://kariyer.cezerirobot.com/tr/open-positions-filter/2027-yaz-donemi-staj)
+* YENİ Cezeri Robot – 2027 Yaz Dönemi Staj – `İstanbul` – son: 15.01.2027 (38 gün kaldı) (bu hafta taramada çıkmadı, önceki haftadan) – Tek birime başvuru – [başvuru linki](https://kariyer.cezerirobot.com/tr/open-positions-filter/2027-yaz-donemi-staj)
 
 Medya / iletişim (1)
 
