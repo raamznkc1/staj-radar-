@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T22:33:23.139Z",
+  "generatedAt": "2026-12-11T23:22:55.200Z",
   "listings": [
     {
       "id": "aktiftech-uzun",
@@ -1031,8 +1031,8 @@
     }
   ],
   "lastRun": {
-    "startedAt": "2026-12-10T22:33:21.445Z",
-    "finishedAt": "2026-12-10T22:33:23.139Z",
+    "startedAt": "2026-12-11T23:22:52.384Z",
+    "finishedAt": "2026-12-11T23:22:55.200Z",
     "sources": {
       "lever:trendyol": {
         "found": 0
@@ -1053,11 +1053,11 @@
         "found": 0
       },
       "recruitee:obilet": {
-        "found": 1
+        "found": 0
       }
     },
     "added": 0,
-    "updated": 1,
+    "updated": 0,
     "closed": 0,
     "searches": 0,
     "costUsd": 0
