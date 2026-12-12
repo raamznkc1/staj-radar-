@@ -1,25 +1,23 @@
-# Staj Radarı haftalık özet · 11.12.2026
+# Staj Radarı haftalık özet · 12.12.2026
 
-30 açık/yakında ilan, 1 tanesi yeni, 3 tanesinin son başvurusu 14 gün içinde, 0 tanesi kapandı.
+30 açık/yakında ilan, 0 tanesi yeni, 3 tanesinin son başvurusu 14 gün içinde, 0 tanesi kapandı.
 Şehre göre: İstanbul 23 · İzmir 7 · Ankara 5 · uzaktan 3 · Türkiye geneli 1
 
 ## 1. Son başvurusu 14 gün içinde
 FMCG / perakende (1)
 
-* P&G – Summer Internship 2027: Information Technology – `İstanbul` – son: 16.12.2026 (5 gün kaldı) (bu hafta taramada çıkmadı, önceki haftadan) – 2028 mezunu lisans/yüksek lisans, akıcı İngilizce – [başvuru linki](https://www.youthall.com/en/pgcareersturkey/summer-internship-2027-information-technology_115/)
+* P&G – Summer Internship 2027: Information Technology – `İstanbul` – son: 16.12.2026 (4 gün kaldı) (bu hafta taramada çıkmadı, önceki haftadan) – 2028 mezunu lisans/yüksek lisans, akıcı İngilizce – [başvuru linki](https://www.youthall.com/en/pgcareersturkey/summer-internship-2027-information-technology_115/)
 
 Enerji (1)
 
-* Shell – IT Infrastructure Internship – `İstanbul` – son: 16.12.2026 (5 gün kaldı) (bu hafta taramada çıkmadı, önceki haftadan) – SGK girişi okuldan, iyi İngilizce – [başvuru linki](https://www.youthall.com/tr/Shell/it-infrastructure-internship_1330/)
+* Shell – IT Infrastructure Internship – `İstanbul` – son: 16.12.2026 (4 gün kaldı) (bu hafta taramada çıkmadı, önceki haftadan) – SGK girişi okuldan, iyi İngilizce – [başvuru linki](https://www.youthall.com/tr/Shell/it-infrastructure-internship_1330/)
 
 Araştırma / kamu (1)
 
-* Ulusal Staj Programı (İŞKUR) – 2027 dönemi staj başvuruları – `Türkiye geneli` – son: 14.12.2026 (3 gün kaldı) (bu hafta taramada çıkmadı, önceki haftadan) – 1 Ocak 1992 ve sonrası doğan lisans öğrencileri – [başvuru linki](https://ulusalstajprogrami.iskur.gov.tr/)
+* Ulusal Staj Programı (İŞKUR) – 2027 dönemi staj başvuruları – `Türkiye geneli` – son: 14.12.2026 (2 gün kaldı) (bu hafta taramada çıkmadı, önceki haftadan) – 1 Ocak 1992 ve sonrası doğan lisans öğrencileri – [başvuru linki](https://ulusalstajprogrami.iskur.gov.tr/)
 
 ## 2. Yeni görülen açık ilanlar
-Medya / iletişim (1)
-
-* YENİ obilet – Marcom Intern – `Istanbul, İstanbul, Türkiye` – son tarih belirtilmemiş (bu hafta taramada çıkmadı, önceki haftadan) – Growth ekibi. – [başvuru linki](https://careers.obilet.com/o/marcom-intern-2)
+Bu hafta bir şey yok.
 
 ## 3. Yakında açılacaklar
 Yazılım / teknoloji (4)
@@ -58,7 +56,7 @@ Yazılım / teknoloji (3)
 
 Savunma sanayii (3)
 
-* Baykar – 2027 Yaz Dönemi Staj (yazılım birimleri dahil) – `İstanbul (birime göre)` – son: 15.01.2027 (35 gün kaldı) (bu hafta taramada çıkmadı, önceki haftadan) – Lisans öğrencileri, zorunlu yaz stajı – [başvuru linki](https://kariyer.baykartech.com/tr/staj/)
+* Baykar – 2027 Yaz Dönemi Staj (yazılım birimleri dahil) – `İstanbul (birime göre)` – son: 15.01.2027 (34 gün kaldı) (bu hafta taramada çıkmadı, önceki haftadan) – Lisans öğrencileri, zorunlu yaz stajı – [başvuru linki](https://kariyer.baykartech.com/tr/staj/)
 * Fergani Uzay – 2027 Yaz Dönemi Stajı – `İstanbul` – son tarih belirtilmemiş (bu hafta taramada çıkmadı, önceki haftadan) – Birime göre – [başvuru linki](https://kariyer.ferganispace.com/tr/staj/)
 * HAVELSAN – Geleceğim HAVELSAN Aday Mühendislik Programı – `Ankara` – son tarih belirtilmemiş (bu hafta taramada çıkmadı, önceki haftadan) – Bilg./Yazılım/EEM 3–4. sınıf – [başvuru linki](https://cs.sakarya.edu.tr/sites/cs.sakarya.edu.tr/file/Sikca_Sorulan_Sorular.pdf)
 
@@ -75,7 +73,11 @@ Finans teknolojisi (2)
 
 Veri / yapay zekâ (1)
 
-* Cezeri Robot – 2027 Yaz Dönemi Staj – `İstanbul` – son: 15.01.2027 (35 gün kaldı) (bu hafta taramada çıkmadı, önceki haftadan) – Tek birime başvuru – [başvuru linki](https://kariyer.cezerirobot.com/tr/open-positions-filter/2027-yaz-donemi-staj)
+* Cezeri Robot – 2027 Yaz Dönemi Staj – `İstanbul` – son: 15.01.2027 (34 gün kaldı) (bu hafta taramada çıkmadı, önceki haftadan) – Tek birime başvuru – [başvuru linki](https://kariyer.cezerirobot.com/tr/open-positions-filter/2027-yaz-donemi-staj)
+
+Medya / iletişim (1)
+
+* obilet – Marcom Intern – `Istanbul, İstanbul, Türkiye` – son tarih belirtilmemiş (bu hafta taramada çıkmadı, önceki haftadan) – Growth ekibi. – [başvuru linki](https://careers.obilet.com/o/marcom-intern-2)
 
 Telekom (1)
 
