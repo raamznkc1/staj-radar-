@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T21:26:37.390Z",
+  "generatedAt": "2026-12-15T01:31:02.972Z",
   "listings": [
     {
       "id": "aktiftech-uzun",
@@ -973,7 +973,7 @@
         "Ankara"
       ],
       "kind": "Program",
-      "status": "acik",
+      "status": "kapandi",
       "sector": "Araştırma / kamu",
       "departments": [],
       "classYears": [
@@ -994,7 +994,7 @@
       "source": "İŞKUR",
       "url": "https://ulusalstajprogrami.iskur.gov.tr/",
       "firstSeenAt": "2026-12-04T19:45:00.000Z",
-      "lastSeenAt": "2026-12-04T19:45:00.000Z"
+      "lastSeenAt": "2026-12-15T01:31:01.908Z"
     },
     {
       "id": "ykt-future-squad",
@@ -1031,8 +1031,8 @@
     }
   ],
   "lastRun": {
-    "startedAt": "2026-12-13T21:26:29.848Z",
-    "finishedAt": "2026-12-13T21:26:37.390Z",
+    "startedAt": "2026-12-15T01:31:01.908Z",
+    "finishedAt": "2026-12-15T01:31:02.972Z",
     "sources": {
       "lever:trendyol": {
         "found": 0
@@ -1058,7 +1058,7 @@
     },
     "added": 0,
     "updated": 0,
-    "closed": 0,
+    "closed": 1,
     "searches": 0,
     "costUsd": 0
   }
