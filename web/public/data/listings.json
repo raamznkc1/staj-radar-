@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T02:16:09.983Z",
+  "generatedAt": "2026-12-16T17:09:10.222Z",
   "listings": [
     {
       "id": "aktiftech-uzun",
@@ -1031,8 +1031,8 @@
     }
   ],
   "lastRun": {
-    "startedAt": "2026-12-16T02:16:08.160Z",
-    "finishedAt": "2026-12-16T02:16:09.983Z",
+    "startedAt": "2026-12-16T17:09:07.523Z",
+    "finishedAt": "2026-12-16T17:09:10.222Z",
     "sources": {
       "lever:trendyol": {
         "found": 0
