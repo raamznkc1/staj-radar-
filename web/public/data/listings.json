@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T17:09:10.222Z",
+  "generatedAt": "2026-12-17T12:56:34.909Z",
   "listings": [
     {
       "id": "aktiftech-uzun",
@@ -585,7 +585,7 @@
         "İstanbul"
       ],
       "kind": "Yaz stajı",
-      "status": "acik",
+      "status": "kapandi",
       "sector": "FMCG / perakende",
       "departments": [],
       "classYears": [
@@ -603,7 +603,7 @@
       "source": "Youthall",
       "url": "https://www.youthall.com/en/pgcareersturkey/summer-internship-2027-information-technology_115/",
       "firstSeenAt": "2026-12-04T19:45:00.000Z",
-      "lastSeenAt": "2026-12-04T19:45:00.000Z"
+      "lastSeenAt": "2026-12-17T12:56:31.503Z"
     },
     {
       "id": "peak-yaz",
@@ -649,7 +649,7 @@
         "İstanbul"
       ],
       "kind": "Uzun dönem",
-      "status": "acik",
+      "status": "kapandi",
       "sector": "Enerji",
       "departments": [
         "Bilgisayar Müh.",
@@ -668,7 +668,7 @@
       "source": "Youthall",
       "url": "https://www.youthall.com/tr/Shell/it-infrastructure-internship_1330/",
       "firstSeenAt": "2026-12-04T19:45:00.000Z",
-      "lastSeenAt": "2026-12-04T19:45:00.000Z"
+      "lastSeenAt": "2026-12-17T12:56:31.503Z"
     },
     {
       "id": "siemens-working-student",
@@ -1031,8 +1031,8 @@
     }
   ],
   "lastRun": {
-    "startedAt": "2026-12-16T17:09:07.523Z",
-    "finishedAt": "2026-12-16T17:09:10.222Z",
+    "startedAt": "2026-12-17T12:56:31.503Z",
+    "finishedAt": "2026-12-17T12:56:34.909Z",
     "sources": {
       "lever:trendyol": {
         "found": 0
@@ -1058,7 +1058,7 @@
     },
     "added": 0,
     "updated": 0,
-    "closed": 0,
+    "closed": 2,
     "searches": 0,
     "costUsd": 0
   }
