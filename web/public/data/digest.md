@@ -78,6 +78,6 @@ Araştırma / kamu (1)
 * TÜBİTAK BİLGEM – Staj başvuru formu (sürekli açık) – `Ankara / İstanbul / Kocaeli` – son tarih belirtilmemiş (bu hafta taramada çıkmadı, önceki haftadan) – Bilgisayar mühendisliği öğrencileri – [başvuru linki](https://staj.bilgem.gov.tr/staj-basvuru)
 
 ## 5. Kapananlar / bitenler
-* P&G – Summer Internship 2027: Information Technology – `İstanbul` – son: 16.12.2026 – 2028 mezunu lisans/yüksek lisans, akıcı İngilizce – [başvuru linki](https://www.youthall.com/en/pgcareersturkey/summer-internship-2027-information-technology_115/)
-* Shell – IT Infrastructure Internship – `İstanbul` – son: 16.12.2026 – SGK girişi okuldan, iyi İngilizce – [başvuru linki](https://www.youthall.com/tr/Shell/it-infrastructure-internship_1330/)
+* P&G – Summer Internship 2027: Information Technology – `İstanbul` – son: 16.12.2026 (bu hafta taramada çıkmadı, önceki haftadan) – 2028 mezunu lisans/yüksek lisans, akıcı İngilizce – [başvuru linki](https://www.youthall.com/en/pgcareersturkey/summer-internship-2027-information-technology_115/)
+* Shell – IT Infrastructure Internship – `İstanbul` – son: 16.12.2026 (bu hafta taramada çıkmadı, önceki haftadan) – SGK girişi okuldan, iyi İngilizce – [başvuru linki](https://www.youthall.com/tr/Shell/it-infrastructure-internship_1330/)
 * Ulusal Staj Programı (İŞKUR) – 2027 dönemi staj başvuruları – `Türkiye geneli` – son: 14.12.2026 (bu hafta taramada çıkmadı, önceki haftadan) – 1 Ocak 1992 ve sonrası doğan lisans öğrencileri – [başvuru linki](https://ulusalstajprogrami.iskur.gov.tr/)
