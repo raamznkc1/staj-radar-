@@ -798,5 +798,37 @@
     "closed": 0,
     "searches": 0,
     "costUsd": 0
+  },
+  {
+    "startedAt": "2026-12-23T20:38:48.308Z",
+    "finishedAt": "2026-12-23T20:38:49.664Z",
+    "sources": {
+      "lever:trendyol": {
+        "found": 0
+      },
+      "lever:dreamgames": {
+        "found": 0
+      },
+      "lever:iyzico": {
+        "found": 0
+      },
+      "lever:picus": {
+        "found": 0
+      },
+      "greenhouse:dreamgames": {
+        "found": 0
+      },
+      "ashby:codeway": {
+        "found": 0
+      },
+      "recruitee:obilet": {
+        "found": 0
+      }
+    },
+    "added": 0,
+    "updated": 0,
+    "closed": 0,
+    "searches": 0,
+    "costUsd": 0
   }
 ]
