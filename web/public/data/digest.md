@@ -1,6 +1,6 @@
-# Staj Radarı haftalık özet · 23.12.2026
+# Staj Radarı haftalık özet · 24.12.2026
 
-27 açık/yakında ilan, 0 tanesi yeni, 0 tanesinin son başvurusu 14 gün içinde, 2 tanesi kapandı.
+27 açık/yakında ilan, 0 tanesi yeni, 0 tanesinin son başvurusu 14 gün içinde, 0 tanesi kapandı.
 Şehre göre: İstanbul 20 · İzmir 6 · Ankara 4 · uzaktan 3
 
 ## 1. Son başvurusu 14 gün içinde
@@ -46,7 +46,7 @@ Yazılım / teknoloji (3)
 
 Savunma sanayii (3)
 
-* Baykar – 2027 Yaz Dönemi Staj (yazılım birimleri dahil) – `İstanbul (birime göre)` – son: 15.01.2027 (23 gün kaldı) (bu hafta taramada çıkmadı, önceki haftadan) – Lisans öğrencileri, zorunlu yaz stajı – [başvuru linki](https://kariyer.baykartech.com/tr/staj/)
+* Baykar – 2027 Yaz Dönemi Staj (yazılım birimleri dahil) – `İstanbul (birime göre)` – son: 15.01.2027 (22 gün kaldı) (bu hafta taramada çıkmadı, önceki haftadan) – Lisans öğrencileri, zorunlu yaz stajı – [başvuru linki](https://kariyer.baykartech.com/tr/staj/)
 * Fergani Uzay – 2027 Yaz Dönemi Stajı – `İstanbul` – son tarih belirtilmemiş (bu hafta taramada çıkmadı, önceki haftadan) – Birime göre – [başvuru linki](https://kariyer.ferganispace.com/tr/staj/)
 * HAVELSAN – Geleceğim HAVELSAN Aday Mühendislik Programı – `Ankara` – son tarih belirtilmemiş (bu hafta taramada çıkmadı, önceki haftadan) – Bilg./Yazılım/EEM 3–4. sınıf – [başvuru linki](https://cs.sakarya.edu.tr/sites/cs.sakarya.edu.tr/file/Sikca_Sorulan_Sorular.pdf)
 
@@ -63,7 +63,7 @@ Finans teknolojisi (2)
 
 Veri / yapay zekâ (1)
 
-* Cezeri Robot – 2027 Yaz Dönemi Staj – `İstanbul` – son: 15.01.2027 (23 gün kaldı) (bu hafta taramada çıkmadı, önceki haftadan) – Tek birime başvuru – [başvuru linki](https://kariyer.cezerirobot.com/tr/open-positions-filter/2027-yaz-donemi-staj)
+* Cezeri Robot – 2027 Yaz Dönemi Staj – `İstanbul` – son: 15.01.2027 (22 gün kaldı) (bu hafta taramada çıkmadı, önceki haftadan) – Tek birime başvuru – [başvuru linki](https://kariyer.cezerirobot.com/tr/open-positions-filter/2027-yaz-donemi-staj)
 
 Medya / iletişim (1)
 
@@ -78,5 +78,4 @@ Araştırma / kamu (1)
 * TÜBİTAK BİLGEM – Staj başvuru formu (sürekli açık) – `Ankara / İstanbul / Kocaeli` – son tarih belirtilmemiş (bu hafta taramada çıkmadı, önceki haftadan) – Bilgisayar mühendisliği öğrencileri – [başvuru linki](https://staj.bilgem.gov.tr/staj-basvuru)
 
 ## 5. Kapananlar / bitenler
-* P&G – Summer Internship 2027: Information Technology – `İstanbul` – son: 16.12.2026 (bu hafta taramada çıkmadı, önceki haftadan) – 2028 mezunu lisans/yüksek lisans, akıcı İngilizce – [başvuru linki](https://www.youthall.com/en/pgcareersturkey/summer-internship-2027-information-technology_115/)
-* Shell – IT Infrastructure Internship – `İstanbul` – son: 16.12.2026 (bu hafta taramada çıkmadı, önceki haftadan) – SGK girişi okuldan, iyi İngilizce – [başvuru linki](https://www.youthall.com/tr/Shell/it-infrastructure-internship_1330/)
+Bu hafta kapanan yok.
