@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T12:56:06.368Z",
+  "generatedAt": "2026-12-26T19:24:31.754Z",
   "listings": [
     {
       "id": "aktiftech-uzun",
@@ -1031,8 +1031,8 @@
     }
   ],
   "lastRun": {
-    "startedAt": "2026-12-26T12:56:04.914Z",
-    "finishedAt": "2026-12-26T12:56:06.368Z",
+    "startedAt": "2026-12-26T19:24:31.125Z",
+    "finishedAt": "2026-12-26T19:24:31.754Z",
     "sources": {
       "lever:trendyol": {
         "found": 0
@@ -1047,7 +1047,8 @@
         "found": 0
       },
       "greenhouse:dreamgames": {
-        "found": 0
+        "found": 0,
+        "error": "Error: Greenhouse dreamgames: HTTP 429"
       },
       "ashby:codeway": {
         "found": 0
