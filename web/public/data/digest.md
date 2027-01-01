@@ -1,10 +1,16 @@
-# Staj Radarı haftalık özet · 31.12.2026
+# Staj Radarı haftalık özet · 01.01.2027
 
-27 açık/yakında ilan, 0 tanesi yeni, 0 tanesinin son başvurusu 14 gün içinde, 0 tanesi kapandı.
+27 açık/yakında ilan, 0 tanesi yeni, 2 tanesinin son başvurusu 14 gün içinde, 0 tanesi kapandı.
 Şehre göre: İstanbul 20 · İzmir 6 · Ankara 4 · uzaktan 3
 
 ## 1. Son başvurusu 14 gün içinde
-Bu hafta bir şey yok.
+Savunma sanayii (1)
+
+* Baykar – 2027 Yaz Dönemi Staj (yazılım birimleri dahil) – `İstanbul (birime göre)` – son: 15.01.2027 (14 gün kaldı) (bu hafta taramada çıkmadı, önceki haftadan) – Lisans öğrencileri, zorunlu yaz stajı – [başvuru linki](https://kariyer.baykartech.com/tr/staj/)
+
+Veri / yapay zekâ (1)
+
+* Cezeri Robot – 2027 Yaz Dönemi Staj – `İstanbul` – son: 15.01.2027 (14 gün kaldı) (bu hafta taramada çıkmadı, önceki haftadan) – Tek birime başvuru – [başvuru linki](https://kariyer.cezerirobot.com/tr/open-positions-filter/2027-yaz-donemi-staj)
 
 ## 2. Yeni görülen açık ilanlar
 Bu hafta bir şey yok.
@@ -44,12 +50,6 @@ Yazılım / teknoloji (3)
 * Ekobim Yazılım – Staj başvuruları – `İzmir` – son tarih belirtilmemiş (bu hafta taramada çıkmadı, önceki haftadan) – Bilgisayar Müh. 3–4. sınıf, staj boyunca İzmir'de ikamet – [başvuru linki](https://tr.indeed.com/q-stajyer-yaz%C4%B1l%C4%B1m-l-%C4%B0zmir-is-ilanlari.html)
 * Teknopark İzmir – Staj / genel başvuru (sürekli açık) – `İzmir (Urla)` – son tarih belirtilmemiş (bu hafta taramada çıkmadı, önceki haftadan) – Üniversite öğrencisi – [başvuru linki](https://www.teknoparkizmir.com.tr/tr/kariyer/genel-basvuru/)
 
-Savunma sanayii (3)
-
-* Baykar – 2027 Yaz Dönemi Staj (yazılım birimleri dahil) – `İstanbul (birime göre)` – son: 15.01.2027 (15 gün kaldı) (bu hafta taramada çıkmadı, önceki haftadan) – Lisans öğrencileri, zorunlu yaz stajı – [başvuru linki](https://kariyer.baykartech.com/tr/staj/)
-* Fergani Uzay – 2027 Yaz Dönemi Stajı – `İstanbul` – son tarih belirtilmemiş (bu hafta taramada çıkmadı, önceki haftadan) – Birime göre – [başvuru linki](https://kariyer.ferganispace.com/tr/staj/)
-* HAVELSAN – Geleceğim HAVELSAN Aday Mühendislik Programı – `Ankara` – son tarih belirtilmemiş (bu hafta taramada çıkmadı, önceki haftadan) – Bilg./Yazılım/EEM 3–4. sınıf – [başvuru linki](https://cs.sakarya.edu.tr/sites/cs.sakarya.edu.tr/file/Sikca_Sorulan_Sorular.pdf)
-
 Otomotiv / üretim (3)
 
 * BorgWarner – Site Software Applications Engineer (Long Term Quality Intern) – `İzmir` – son tarih belirtilmemiş (bu hafta taramada çıkmadı, önceki haftadan) – Uzun dönem stajyer – [başvuru linki](https://tr.indeed.com/STAJYER-jobs-in-%C4%B0zmir)
@@ -61,9 +61,10 @@ Finans teknolojisi (2)
 * Aktiftech (Aktif Bank) – Bilgi Teknolojileri Uzun Dönem Part-time Stajyeri – `İstanbul` – son tarih belirtilmemiş (bu hafta taramada çıkmadı, önceki haftadan) – Bilg./Yazılım Müh. 3–4. sınıf – [başvuru linki](https://toptalent.co/aktifbank-bilgi-teknolojileri-uzun-donem-stajyeri-114413)
 * Anadolu Sigorta – Bilgi Teknolojileri Stajyeri (yarı zamanlı) – `İstanbul` – son tarih belirtilmemiş (bu hafta taramada çıkmadı, önceki haftadan) – Bilgisayar, EEM, Matematik Müh. 3–4. sınıf – [başvuru linki](https://toptalent.co/anadolu-sigorta-bilgi-teknolojileri-stajyeri-yari-zamanli)
 
-Veri / yapay zekâ (1)
+Savunma sanayii (2)
 
-* Cezeri Robot – 2027 Yaz Dönemi Staj – `İstanbul` – son: 15.01.2027 (15 gün kaldı) (bu hafta taramada çıkmadı, önceki haftadan) – Tek birime başvuru – [başvuru linki](https://kariyer.cezerirobot.com/tr/open-positions-filter/2027-yaz-donemi-staj)
+* Fergani Uzay – 2027 Yaz Dönemi Stajı – `İstanbul` – son tarih belirtilmemiş (bu hafta taramada çıkmadı, önceki haftadan) – Birime göre – [başvuru linki](https://kariyer.ferganispace.com/tr/staj/)
+* HAVELSAN – Geleceğim HAVELSAN Aday Mühendislik Programı – `Ankara` – son tarih belirtilmemiş (bu hafta taramada çıkmadı, önceki haftadan) – Bilg./Yazılım/EEM 3–4. sınıf – [başvuru linki](https://cs.sakarya.edu.tr/sites/cs.sakarya.edu.tr/file/Sikca_Sorulan_Sorular.pdf)
 
 Medya / iletişim (1)
 
