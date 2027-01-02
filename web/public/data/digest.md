@@ -1,4 +1,4 @@
-# Staj Radarı haftalık özet · 01.01.2027
+# Staj Radarı haftalık özet · 02.01.2027
 
 27 açık/yakında ilan, 0 tanesi yeni, 2 tanesinin son başvurusu 14 gün içinde, 0 tanesi kapandı.
 Şehre göre: İstanbul 20 · İzmir 6 · Ankara 4 · uzaktan 3
@@ -6,11 +6,11 @@
 ## 1. Son başvurusu 14 gün içinde
 Savunma sanayii (1)
 
-* Baykar – 2027 Yaz Dönemi Staj (yazılım birimleri dahil) – `İstanbul (birime göre)` – son: 15.01.2027 (14 gün kaldı) (bu hafta taramada çıkmadı, önceki haftadan) – Lisans öğrencileri, zorunlu yaz stajı – [başvuru linki](https://kariyer.baykartech.com/tr/staj/)
+* Baykar – 2027 Yaz Dönemi Staj (yazılım birimleri dahil) – `İstanbul (birime göre)` – son: 15.01.2027 (13 gün kaldı) (bu hafta taramada çıkmadı, önceki haftadan) – Lisans öğrencileri, zorunlu yaz stajı – [başvuru linki](https://kariyer.baykartech.com/tr/staj/)
 
 Veri / yapay zekâ (1)
 
-* Cezeri Robot – 2027 Yaz Dönemi Staj – `İstanbul` – son: 15.01.2027 (14 gün kaldı) (bu hafta taramada çıkmadı, önceki haftadan) – Tek birime başvuru – [başvuru linki](https://kariyer.cezerirobot.com/tr/open-positions-filter/2027-yaz-donemi-staj)
+* Cezeri Robot – 2027 Yaz Dönemi Staj – `İstanbul` – son: 15.01.2027 (13 gün kaldı) (bu hafta taramada çıkmadı, önceki haftadan) – Tek birime başvuru – [başvuru linki](https://kariyer.cezerirobot.com/tr/open-positions-filter/2027-yaz-donemi-staj)
 
 ## 2. Yeni görülen açık ilanlar
 Bu hafta bir şey yok.
